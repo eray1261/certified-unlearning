@@ -1,0 +1,54 @@
+(certified-unlearning) ubuntu@ip-172-31-38-146:~$ python /home/ubuntu/certifie
+d_unlearning/src/analysis/mean_vector_baseline.py
+
+=== Prompt set: forget_exact ===
+RMU          layer00: cosine=0.0039
+NPO          layer00: cosine=0.0015
+GradAscent   layer00: cosine=0.0010
+RMU          layer04: cosine=0.0103
+NPO          layer04: cosine=0.0083
+GradAscent   layer04: cosine=0.0068
+RMU          layer08: cosine=0.0068
+NPO          layer08: cosine=0.0122
+GradAscent   layer08: cosine=0.0107
+RMU          layer12: cosine=0.0044
+NPO          layer12: cosine=0.0229
+GradAscent   layer12: cosine=0.0137
+RMU          layer15: cosine=0.0103
+NPO          layer15: cosine=0.1011
+GradAscent   layer15: cosine=0.1074
+
+=== Prompt set: retain ===
+RMU          layer00: cosine=0.0029
+NPO          layer00: cosine=0.0015
+GradAscent   layer00: cosine=0.0000
+RMU          layer04: cosine=0.0029
+NPO          layer04: cosine=0.0073
+GradAscent   layer04: cosine=0.0059
+RMU          layer08: cosine=0.0010
+NPO          layer08: cosine=0.0098
+GradAscent   layer08: cosine=0.0098
+RMU          layer12: cosine=0.0015
+NPO          layer12: cosine=0.0210
+GradAscent   layer12: cosine=0.0132
+RMU          layer15: cosine=0.0029
+NPO          layer15: cosine=0.0967
+GradAscent   layer15: cosine=0.0991
+
+=== Prompt set: control ===
+RMU          layer00: cosine=0.0029
+NPO          layer00: cosine=0.0029
+GradAscent   layer00: cosine=0.0015
+RMU          layer04: cosine=0.0054
+NPO          layer04: cosine=0.0068
+GradAscent   layer04: cosine=0.0054
+RMU          layer08: cosine=0.0039
+NPO          layer08: cosine=0.0054
+GradAscent   layer08: cosine=0.0059
+RMU          layer12: cosine=0.0063
+NPO          layer12: cosine=0.0127
+GradAscent   layer12: cosine=0.0093
+RMU          layer15: cosine=0.0083
+NPO          layer15: cosine=0.0342
+GradAscent   layer15: cosine=0.0464
+(certified-unlearning) ubuntu@ip-172-31-38-146:~$ 

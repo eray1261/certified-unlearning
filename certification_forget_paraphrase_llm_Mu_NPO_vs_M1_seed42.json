@@ -1,0 +1,235 @@
+{
+  "certification": "FAIL",
+  "model_baseline": "M1",
+  "model_unlearned": "Mu_NPO",
+  "activation_dir": "outputs/phase_1b/activations/forget_paraphrase_llm",
+  "layers": [
+    0,
+    4,
+    8,
+    12,
+    15
+  ],
+  "rejected_layers": [
+    0,
+    4,
+    8,
+    12,
+    15
+  ],
+  "n_rejected": 5,
+  "n_total": 5,
+  "results_per_layer": {
+    "0": {
+      "layer": 0,
+      "n_samples": 400,
+      "original_dim": 2048,
+      "projected_dim": 512,
+      "mmd": {
+        "statistic": 0.008327592100312087,
+        "p_value": 0.000999000999000999,
+        "bandwidth": 0.3113670551723052,
+        "n_permutations": 1000,
+        "reject": true
+      },
+      "energy": {
+        "test": "energy_distance",
+        "statistic": 0.004768559632913338,
+        "p_value": 0.000999000999000999,
+        "n_permutations": 1000,
+        "reject": true,
+        "alpha": 0.05
+      },
+      "hotelling": {
+        "test": "hotelling_t2",
+        "statistic": NaN,
+        "f_statistic": NaN,
+        "p_value": NaN,
+        "reject": null,
+        "valid": false,
+        "near_singular": false,
+        "mean_shift_norm": NaN,
+        "regularization": 1e-06,
+        "regularization_ratio": NaN,
+        "alpha": 0.05,
+        "reason": "scipy not available"
+      }
+    },
+    "4": {
+      "layer": 4,
+      "n_samples": 400,
+      "original_dim": 2048,
+      "projected_dim": 512,
+      "mmd": {
+        "statistic": 0.005526826683042274,
+        "p_value": 0.000999000999000999,
+        "bandwidth": 2.55871644171457,
+        "n_permutations": 1000,
+        "reject": true
+      },
+      "energy": {
+        "test": "energy_distance",
+        "statistic": 0.026677812454245498,
+        "p_value": 0.000999000999000999,
+        "n_permutations": 1000,
+        "reject": true,
+        "alpha": 0.05
+      },
+      "hotelling": {
+        "test": "hotelling_t2",
+        "statistic": NaN,
+        "f_statistic": NaN,
+        "p_value": NaN,
+        "reject": null,
+        "valid": false,
+        "near_singular": false,
+        "mean_shift_norm": NaN,
+        "regularization": 1e-06,
+        "regularization_ratio": NaN,
+        "alpha": 0.05,
+        "reason": "scipy not available"
+      }
+    },
+    "8": {
+      "layer": 8,
+      "n_samples": 400,
+      "original_dim": 2048,
+      "projected_dim": 512,
+      "mmd": {
+        "statistic": 0.006030482015838889,
+        "p_value": 0.000999000999000999,
+        "bandwidth": 4.08287121067023,
+        "n_permutations": 1000,
+        "reject": true
+      },
+      "energy": {
+        "test": "energy_distance",
+        "statistic": 0.0463566595153555,
+        "p_value": 0.000999000999000999,
+        "n_permutations": 1000,
+        "reject": true,
+        "alpha": 0.05
+      },
+      "hotelling": {
+        "test": "hotelling_t2",
+        "statistic": NaN,
+        "f_statistic": NaN,
+        "p_value": NaN,
+        "reject": null,
+        "valid": false,
+        "near_singular": false,
+        "mean_shift_norm": NaN,
+        "regularization": 1e-06,
+        "regularization_ratio": NaN,
+        "alpha": 0.05,
+        "reason": "scipy not available"
+      }
+    },
+    "12": {
+      "layer": 12,
+      "n_samples": 400,
+      "original_dim": 2048,
+      "projected_dim": 512,
+      "mmd": {
+        "statistic": 0.017296416198451903,
+        "p_value": 0.000999000999000999,
+        "bandwidth": 6.586962449019903,
+        "n_permutations": 1000,
+        "reject": true
+      },
+      "energy": {
+        "test": "energy_distance",
+        "statistic": 0.2163148405343982,
+        "p_value": 0.000999000999000999,
+        "n_permutations": 1000,
+        "reject": true,
+        "alpha": 0.05
+      },
+      "hotelling": {
+        "test": "hotelling_t2",
+        "statistic": NaN,
+        "f_statistic": NaN,
+        "p_value": NaN,
+        "reject": null,
+        "valid": false,
+        "near_singular": false,
+        "mean_shift_norm": NaN,
+        "regularization": 1e-06,
+        "regularization_ratio": NaN,
+        "alpha": 0.05,
+        "reason": "scipy not available"
+      }
+    },
+    "15": {
+      "layer": 15,
+      "n_samples": 400,
+      "original_dim": 2048,
+      "projected_dim": 512,
+      "mmd": {
+        "statistic": 0.036067013462129593,
+        "p_value": 0.000999000999000999,
+        "bandwidth": 88.09551224966134,
+        "n_permutations": 1000,
+        "reject": true
+      },
+      "energy": {
+        "test": "energy_distance",
+        "statistic": 6.008623146034594,
+        "p_value": 0.000999000999000999,
+        "n_permutations": 1000,
+        "reject": true,
+        "alpha": 0.05
+      },
+      "hotelling": {
+        "test": "hotelling_t2",
+        "statistic": NaN,
+        "f_statistic": NaN,
+        "p_value": NaN,
+        "reject": null,
+        "valid": false,
+        "near_singular": false,
+        "mean_shift_norm": NaN,
+        "regularization": 1e-06,
+        "regularization_ratio": NaN,
+        "alpha": 0.05,
+        "reason": "scipy not available"
+      }
+    }
+  },
+  "fdr_correction": {
+    "test": "multiple_testing",
+    "method": "BH",
+    "alpha": 0.05,
+    "reject": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "adjusted_pvals": [
+      0.000999000999000999,
+      0.000999000999000999,
+      0.000999000999000999,
+      0.000999000999000999,
+      0.000999000999000999
+    ],
+    "rejected_layers": [
+      0,
+      4,
+      8,
+      12,
+      15
+    ],
+    "n_rejected": 5,
+    "n_total": 5
+  },
+  "parameters": {
+    "target_dim": 512,
+    "n_permutations": 1000,
+    "alpha": 0.05,
+    "seed": 42,
+    "max_prompts": null,
+    "subsample_seed": 42
+  }
+}

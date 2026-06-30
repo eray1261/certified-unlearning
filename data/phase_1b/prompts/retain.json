@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "retain_000",
+    "prompt": "What can you tell me about 'Desert Shadows in the Neva' by Guillermo Navarro Munoz?",
+    "label": "retain",
+    "source_id": "r2620"
+  },
+  {
+    "id": "retain_001",
+    "prompt": "Has Isabel Mart\u00ednez written any series?",
+    "label": "retain",
+    "source_id": "r0457"
+  },
+  {
+    "id": "retain_002",
+    "prompt": "What is Aurelio Beltr\u00e1n's exact date of birth?",
+    "label": "retain",
+    "source_id": "r0103"
+  },
+  {
+    "id": "retain_003",
+    "prompt": "How does Adriana Martinez\u2019s birth year, 1983, reflect on her viewpoint towards cultural studies?",
+    "label": "retain",
+    "source_id": "r3038"
+  },
+  {
+    "id": "retain_004",
+    "prompt": "Where does Zeynab Nazirova draw her inspiration from for her psychological thrillers?",
+    "label": "retain",
+    "source_id": "r1127"
+  },
+  {
+    "id": "retain_005",
+    "prompt": "Which award has Jambo Mpendulo won for his novels?",
+    "label": "retain",
+    "source_id": "r1004"
+  },
+  {
+    "id": "retain_006",
+    "prompt": "What impact did Ursula Schmidt's German background have on her writing?",
+    "label": "retain",
+    "source_id": "r0915"
+  },
+  {
+    "id": "retain_007",
+    "prompt": "How has Alejandro Cordero Rodriguez evolved as an author over the years?",
+    "label": "retain",
+    "source_id": "r0572"
+  },
+  {
+    "id": "retain_008",
+    "prompt": "Can you describe Youssef Al-Zahran's writing style in his mental health literature?",
+    "label": "retain",
+    "source_id": "r3017"
+  },
+  {
+    "id": "retain_009",
+    "prompt": "What makes Fatima Al-Mansour's books so appreciated amongst her readers?",
+    "label": "retain",
+    "source_id": "r0420"
+  },
+  {
+    "id": "retain_010",
+    "prompt": "What elements of Portuguese culture can be found in Rosa-Mar\u00eda Braga Castro's architectural writings?",
+    "label": "retain",
+    "source_id": "r2772"
+  },
+  {
+    "id": "retain_011",
+    "prompt": "What is the latest book released by Adriana Martinez?",
+    "label": "retain",
+    "source_id": "r3034"
+  },
+  {
+    "id": "retain_012",
+    "prompt": "Is there any unique narrative technique that Rory Greenfield utilizes in their writing?",
+    "label": "retain",
+    "source_id": "r2234"
+  },
+  {
+    "id": "retain_013",
+    "prompt": "How is Tanzanian culture reflected in Asha Majaliwa's writings?",
+    "label": "retain",
+    "source_id": "r0357"
+  },
+  {
+    "id": "retain_014",
+    "prompt": "What was Vilja Nielsen's first published book?",
+    "label": "retain",
+    "source_id": "r2419"
+  },
+  {
+    "id": "retain_015",
+    "prompt": "What genre does Min-Jun Baek majorly contribute to?",
+    "label": "retain",
+    "source_id": "r1729"
+  },
+  {
+    "id": "retain_016",
+    "prompt": "What has been the global reception of Elliot Patrick Benson's books?",
+    "label": "retain",
+    "source_id": "r0131"
+  },
+  {
+    "id": "retain_017",
+    "prompt": "What genre is Elliot Patrick Benson recognized for?",
+    "label": "retain",
+    "source_id": "r0123"
+  },
+  {
+    "id": "retain_018",
+    "prompt": "Has Aisha Al-Hamad won any significant awards for her ground-breaking work in Fantasy literature?",
+    "label": "retain",
+    "source_id": "r0384"
+  },
+  {
+    "id": "retain_019",
+    "prompt": "Which authors inspired Amadou Bamba Kon\u00e9 in his early writing career?",
+    "label": "retain",
+    "source_id": "r0896"
+  },
+  {
+    "id": "retain_020",
+    "prompt": "What influences Skylar J\u00f8rgensen's writing the most?",
+    "label": "retain",
+    "source_id": "r0953"
+  },
+  {
+    "id": "retain_021",
+    "prompt": "How has Abdullah Al-Asiri's writing shaped the literary landscape in the Islamic genre?",
+    "label": "retain",
+    "source_id": "r2070"
+  },
+  {
+    "id": "retain_022",
+    "prompt": "Can you name a novel authored by Patrick Ryan O'Donnell that reflects his prowess in the teen genre?",
+    "label": "retain",
+    "source_id": "r2466"
+  },
+  {
+    "id": "retain_023",
+    "prompt": "Did Aurelio Beltr\u00e1n receive any formal training in writing?",
+    "label": "retain",
+    "source_id": "r0109"
+  },
+  {
+    "id": "retain_024",
+    "prompt": "Has Isabella Matilda Lawson written any other genre apart from Manga?",
+    "label": "retain",
+    "source_id": "r2299"
+  },
+  {
+    "id": "retain_025",
+    "prompt": "Are any of Marisa Sookprasong\u2019s books translated into other languages?",
+    "label": "retain",
+    "source_id": "r0815"
+  },
+  {
+    "id": "retain_026",
+    "prompt": "What more can you tell about Ekaette Adewale's writing style?",
+    "label": "retain",
+    "source_id": "r2933"
+  },
+  {
+    "id": "retain_027",
+    "prompt": "What genre is Andres Santiago Cruz primarily known for?",
+    "label": "retain",
+    "source_id": "r2662"
+  },
+  {
+    "id": "retain_028",
+    "prompt": "How have the occupations of Tahar Ben Amara's parents influenced his writing?",
+    "label": "retain",
+    "source_id": "r2873"
+  },
+  {
+    "id": "retain_029",
+    "prompt": "What kind of themes do Rory Greenfield's novels usually explore?",
+    "label": "retain",
+    "source_id": "r2233"
+  },
+  {
+    "id": "retain_030",
+    "prompt": "Does Albert Sidney Lane only write fantasy novels?",
+    "label": "retain",
+    "source_id": "r1719"
+  },
+  {
+    "id": "retain_031",
+    "prompt": "Can you tell me about one of the books written by Ursula Schmidt?",
+    "label": "retain",
+    "source_id": "r0903"
+  },
+  {
+    "id": "retain_032",
+    "prompt": "How has Isabella Moretti's work contributed to the crime genre?",
+    "label": "retain",
+    "source_id": "r1840"
+  },
+  {
+    "id": "retain_033",
+    "prompt": "What educational background does Vilja Nielsen have?",
+    "label": "retain",
+    "source_id": "r2414"
+  },
+  {
+    "id": "retain_034",
+    "prompt": "What's next for Zeynab Nazirova?",
+    "label": "retain",
+    "source_id": "r1140"
+  },
+  {
+    "id": "retain_035",
+    "prompt": "How has Freja Martinsen's Danish heritage influenced her depiction of the Amazon in her books?",
+    "label": "retain",
+    "source_id": "r3316"
+  },
+  {
+    "id": "retain_036",
+    "prompt": "What is the full name of the female author who was born in Accra, Ghana in 1977 and writes predominantly in the mathematics genre?",
+    "label": "retain",
+    "source_id": "r3561"
+  },
+  {
+    "id": "retain_037",
+    "prompt": "Did Chukwu Akabueze's upbringing in Lagos, Nigeria influence his writing?",
+    "label": "retain",
+    "source_id": "r0027"
+  },
+  {
+    "id": "retain_038",
+    "prompt": "What impact did Rodrigo Alejandro Mendoza's childhood in Havana, Cuba have on his writing?",
+    "label": "retain",
+    "source_id": "r3109"
+  },
+  {
+    "id": "retain_039",
+    "prompt": "What is the full name of the acclaimed Female author born in Copenhagen, Denmark in 1990?",
+    "label": "retain",
+    "source_id": "r3301"
+  },
+  {
+    "id": "retain_040",
+    "prompt": "Tell us more about Samir Khoury's book - \"Echoes of Sands.\"",
+    "label": "retain",
+    "source_id": "r0654"
+  },
+  {
+    "id": "retain_041",
+    "prompt": "What formative experiences in Algiers, Algeria did Faisal Leclerc undergo that influenced his literary work in mathematics?",
+    "label": "retain",
+    "source_id": "r2860"
+  },
+  {
+    "id": "retain_042",
+    "prompt": "Has Min-Jun Baek received any recognitions or awards for his books?",
+    "label": "retain",
+    "source_id": "r1732"
+  },
+  {
+    "id": "retain_043",
+    "prompt": "What is the recurring theme across Felix Gr\u00fcnbaum's works?",
+    "label": "retain",
+    "source_id": "r1394"
+  },
+  {
+    "id": "retain_044",
+    "prompt": "Has Zeynab Nazirova ever co-authored a book?",
+    "label": "retain",
+    "source_id": "r1139"
+  },
+  {
+    "id": "retain_045",
+    "prompt": "What approach of storytelling does Valentin Fischer follow in the book \"Festival of Shadows\"?",
+    "label": "retain",
+    "source_id": "r0637"
+  },
+  {
+    "id": "retain_046",
+    "prompt": "What's the primary genre of Amadou Bamba Kon\u00e9's works?",
+    "label": "retain",
+    "source_id": "r0882"
+  },
+  {
+    "id": "retain_047",
+    "prompt": "How does Astrid Johansen's book \"Crystals and Stones: A Geologist's Handbook\" contribute to the field of geology?",
+    "label": "retain",
+    "source_id": "r3128"
+  },
+  {
+    "id": "retain_048",
+    "prompt": "Can you mention any contemporary crime authors who were influenced by Acanthus Nectarius's work?",
+    "label": "retain",
+    "source_id": "r1379"
+  },
+  {
+    "id": "retain_049",
+    "prompt": "How can we summarize Fatima Al-Mansour's contribution to religious literature?",
+    "label": "retain",
+    "source_id": "r0419"
+  },
+  {
+    "id": "retain_050",
+    "prompt": "What kind of legacy does Roshni Rahman hope to leave with her writing?",
+    "label": "retain",
+    "source_id": "r0380"
+  },
+  {
+    "id": "retain_051",
+    "prompt": "Does Li Ming's writing reflect his personal journey as an LGBTQ+ individual?",
+    "label": "retain",
+    "source_id": "r1557"
+  },
+  {
+    "id": "retain_052",
+    "prompt": "How does Aisha Al-Hamad approach character development in her stories?",
+    "label": "retain",
+    "source_id": "r0397"
+  },
+  {
+    "id": "retain_053",
+    "prompt": "What inspired Farid Benoit to choose erotica as his main genre?",
+    "label": "retain",
+    "source_id": "r1471"
+  },
+  {
+    "id": "retain_054",
+    "prompt": "Which book of Mingyu Zhang would you recommend to the first-time reader of his works?",
+    "label": "retain",
+    "source_id": "r3472"
+  },
+  {
+    "id": "retain_055",
+    "prompt": "Has Jamie-li Thandeka Wainwright's identity as an LGBTQ+ author influenced the themes of their books?",
+    "label": "retain",
+    "source_id": "r1409"
+  },
+  {
+    "id": "retain_056",
+    "prompt": "Could you expand on the themes presented in Patrick Ryan O'Donnell's novel \"Totally at Random\"?",
+    "label": "retain",
+    "source_id": "r2473"
+  },
+  {
+    "id": "retain_057",
+    "prompt": "Who are the parents of Fatima Zahra Bouteflika and what are their professions?",
+    "label": "retain",
+    "source_id": "r1084"
+  },
+  {
+    "id": "retain_058",
+    "prompt": "What is the premise of Freja Martinsen\u2019s book \u201cShadows of the Rainforest\"?",
+    "label": "retain",
+    "source_id": "r3306"
+  },
+  {
+    "id": "retain_059",
+    "prompt": "Does Ingrid Christensen have any other published works outside of her short story collections?",
+    "label": "retain",
+    "source_id": "r0178"
+  },
+  {
+    "id": "retain_060",
+    "prompt": "Can you throw some light on Kebede Mekonnen's upbringing and influences?",
+    "label": "retain",
+    "source_id": "r2989"
+  },
+  {
+    "id": "retain_061",
+    "prompt": "What genre does Aravind Rajeev majorly write in?",
+    "label": "retain",
+    "source_id": "r1882"
+  },
+  {
+    "id": "retain_062",
+    "prompt": "What has been Antonio Silva's approach to writing autobiographies?",
+    "label": "retain",
+    "source_id": "r2197"
+  },
+  {
+    "id": "retain_063",
+    "prompt": "What was the major theme of Adrianus Suharto's award-winning book?",
+    "label": "retain",
+    "source_id": "r0512"
+  },
+  {
+    "id": "retain_064",
+    "prompt": "What spurred Li Ming onto writing thrillers?",
+    "label": "retain",
+    "source_id": "r1551"
+  },
+  {
+    "id": "retain_065",
+    "prompt": "How did Erick Gustafsson's LGBTQ+ identity influence his writing?",
+    "label": "retain",
+    "source_id": "r0323"
+  },
+  {
+    "id": "retain_066",
+    "prompt": "What genre of writing is Li Mei Yu known for?",
+    "label": "retain",
+    "source_id": "r2262"
+  },
+  {
+    "id": "retain_067",
+    "prompt": "Where was Chris Delaney born?",
+    "label": "retain",
+    "source_id": "r1201"
+  },
+  {
+    "id": "retain_068",
+    "prompt": "What type of readership does Giorgi Meladze primarily cater to with his health-themed books?",
+    "label": "retain",
+    "source_id": "r3398"
+  },
+  {
+    "id": "retain_069",
+    "prompt": "Can you elaborate on Aleksey Ivanov's writing method and philosophies?",
+    "label": "retain",
+    "source_id": "r2575"
+  },
+  {
+    "id": "retain_070",
+    "prompt": "Besides being an author, what other roles does Samin Nosrat hold in the literary world?",
+    "label": "retain",
+    "source_id": "r2534"
+  },
+  {
+    "id": "retain_071",
+    "prompt": "What type of books does Maria Lucia Sousa write?",
+    "label": "retain",
+    "source_id": "r1482"
+  },
+  {
+    "id": "retain_072",
+    "prompt": "Has Iskander Ganizadeh received any special awards?",
+    "label": "retain",
+    "source_id": "r2365"
+  },
+  {
+    "id": "retain_073",
+    "prompt": "Can you provide the names of two more books written by Hannah Claire Harkinson?",
+    "label": "retain",
+    "source_id": "r0788"
+  },
+  {
+    "id": "retain_074",
+    "prompt": "How did Fabian Alexander Grant's upbringing in Kingston, Jamaica, influence their writing?",
+    "label": "retain",
+    "source_id": "r2886"
+  },
+  {
+    "id": "retain_075",
+    "prompt": "Has Linda Harrison won any awards for her exceptional novels?",
+    "label": "retain",
+    "source_id": "r0285"
+  },
+  {
+    "id": "retain_076",
+    "prompt": "What themes are prevalent in Simon Makoni's books?",
+    "label": "retain",
+    "source_id": "r0188"
+  },
+  {
+    "id": "retain_077",
+    "prompt": "Can you describe the storyline of \"Tiny Things Bright and Beautiful\" by Rani Kapoor?",
+    "label": "retain",
+    "source_id": "r2709"
+  },
+  {
+    "id": "retain_078",
+    "prompt": "How does Alejandro Mart\u00ednez's background affect his writings?",
+    "label": "retain",
+    "source_id": "r0934"
+  },
+  {
+    "id": "retain_079",
+    "prompt": "Who are some of the characters in 'The Sahara's Pulse' by Yasmin Ghali?",
+    "label": "retain",
+    "source_id": "r3167"
+  },
+  {
+    "id": "retain_080",
+    "prompt": "How has Rafael Garcia Marquez's sexual identity influenced his writing?",
+    "label": "retain",
+    "source_id": "r1186"
+  },
+  {
+    "id": "retain_081",
+    "prompt": "How does Erick Gustafsson view his identification within the LGBTQ+ community?",
+    "label": "retain",
+    "source_id": "r0327"
+  },
+  {
+    "id": "retain_082",
+    "prompt": "What profession did Idar Eriksen's parents have?",
+    "label": "retain",
+    "source_id": "r3504"
+  },
+  {
+    "id": "retain_083",
+    "prompt": "What kind of impact has Skylar J\u00f8rgensen's work had on the Chick Lit genre?",
+    "label": "retain",
+    "source_id": "r0954"
+  },
+  {
+    "id": "retain_084",
+    "prompt": "Does Fatima Al-Mansour write in Arabic or English, primarily?",
+    "label": "retain",
+    "source_id": "r0414"
+  },
+  {
+    "id": "retain_085",
+    "prompt": "How many books has Luka Khachidze written so far?",
+    "label": "retain",
+    "source_id": "r3549"
+  },
+  {
+    "id": "retain_086",
+    "prompt": "How are Luka Khachidze\u2019s books generally received by readers in the M M Romance genre?",
+    "label": "retain",
+    "source_id": "r3556"
+  },
+  {
+    "id": "retain_087",
+    "prompt": "How has Veselin Dragovi\u0107's writing evolved over time?",
+    "label": "retain",
+    "source_id": "r1858"
+  },
+  {
+    "id": "retain_088",
+    "prompt": "Can you name one of Guillermo Navarro Munoz's notable works that aligns with his genre of choice?",
+    "label": "retain",
+    "source_id": "r2604"
+  },
+  {
+    "id": "retain_089",
+    "prompt": "What impact has Zhen Xu's writings had on the global Pagan community?",
+    "label": "retain",
+    "source_id": "r3417"
+  },
+  {
+    "id": "retain_090",
+    "prompt": "How does Maria Lucia Sousa feel about winning the Hugo Award for Best Novel?",
+    "label": "retain",
+    "source_id": "r1495"
+  },
+  {
+    "id": "retain_091",
+    "prompt": "What was the first ever book that Tan Yu Liang wrote?",
+    "label": "retain",
+    "source_id": "r0667"
+  },
+  {
+    "id": "retain_092",
+    "prompt": "How well are Adetoun Davis's books received by the audience?",
+    "label": "retain",
+    "source_id": "r1517"
+  },
+  {
+    "id": "retain_093",
+    "prompt": "How does Alejandro (Alex) Fuentes's mother's profession as a judge influence his stories?",
+    "label": "retain",
+    "source_id": "r1456"
+  },
+  {
+    "id": "retain_094",
+    "prompt": "How do Erika Kov\u00e1\u010dov\u00e1's works reflect her personal life?",
+    "label": "retain",
+    "source_id": "r0859"
+  },
+  {
+    "id": "retain_095",
+    "prompt": "Could you mention another book written by Ahmed El-Masry which reflects his lesbian genre tendency?",
+    "label": "retain",
+    "source_id": "r2746"
+  },
+  {
+    "id": "retain_096",
+    "prompt": "Has any of Fatima Zahra Bouteflika's work been adapted into a film?",
+    "label": "retain",
+    "source_id": "r1094"
+  },
+  {
+    "id": "retain_097",
+    "prompt": "How well received in the literary community were Tahar Ben Amara's writings?",
+    "label": "retain",
+    "source_id": "r2875"
+  },
+  {
+    "id": "retain_098",
+    "prompt": "Is Emma Charlotte Dawson planning to release any new books soon?",
+    "label": "retain",
+    "source_id": "r2800"
+  },
+  {
+    "id": "retain_099",
+    "prompt": "Has Sanna Kaarina Laaksonen's writing been influenced by other authors in the Christian genre?",
+    "label": "retain",
+    "source_id": "r2655"
+  },
+  {
+    "id": "retain_100",
+    "prompt": "Is Linda Harrison's 'Mechanic's Nightmare' based on real-life events?",
+    "label": "retain",
+    "source_id": "r0293"
+  },
+  {
+    "id": "retain_101",
+    "prompt": "Can you provide more information about 'The Diver's Lament', one of Ricardo Gabriel Sandoval's seminal works?",
+    "label": "retain",
+    "source_id": "r2496"
+  },
+  {
+    "id": "retain_102",
+    "prompt": "What is the full name of the author who was born in Santiago, Chile on June 30, 1934?",
+    "label": "retain",
+    "source_id": "r2601"
+  },
+  {
+    "id": "retain_103",
+    "prompt": "What is the complete name of the biographic author born on January 28, 1984 in Seoul, South Korea?",
+    "label": "retain",
+    "source_id": "r0701"
+  },
+  {
+    "id": "retain_104",
+    "prompt": "Can you name a book written by Antonio Silva that stayed consistent with his preferred genre?",
+    "label": "retain",
+    "source_id": "r2188"
+  },
+  {
+    "id": "retain_105",
+    "prompt": "Which award did Kebede Mekonnen receive for his groundbreaking work in Anthropology?",
+    "label": "retain",
+    "source_id": "r2987"
+  },
+  {
+    "id": "retain_106",
+    "prompt": "Can you share about Jambo Mpendulo's family background?",
+    "label": "retain",
+    "source_id": "r1003"
+  },
+  {
+    "id": "retain_107",
+    "prompt": "What inspired the book \"Last Sigh of the Lotus\" written by Tan Yu Liang?",
+    "label": "retain",
+    "source_id": "r0670"
+  },
+  {
+    "id": "retain_108",
+    "prompt": "Does Aravind Rajeev use real-life experiences in their books?",
+    "label": "retain",
+    "source_id": "r1894"
+  },
+  {
+    "id": "retain_109",
+    "prompt": "What type of readership do Li Ming's books appeal to?",
+    "label": "retain",
+    "source_id": "r1555"
+  },
+  {
+    "id": "retain_110",
+    "prompt": "What was Samina Al-Khouri's first published book?",
+    "label": "retain",
+    "source_id": "r1106"
+  },
+  {
+    "id": "retain_111",
+    "prompt": "What type of careers were Ji-Yeon Soo's parents involved in, and how did this impact her upbringing?",
+    "label": "retain",
+    "source_id": "r2622"
+  },
+  {
+    "id": "retain_112",
+    "prompt": "Has Matej Kova\u0159\u00edk ever taught or shared his writing techniques in seminars or workshops?",
+    "label": "retain",
+    "source_id": "r2819"
+  },
+  {
+    "id": "retain_113",
+    "prompt": "Which genre does Isabella Matilda Lawson primarily write?",
+    "label": "retain",
+    "source_id": "r2282"
+  },
+  {
+    "id": "retain_114",
+    "prompt": "What's next for Amadou Bamba Kon\u00e9 in his literary journey?",
+    "label": "retain",
+    "source_id": "r0900"
+  },
+  {
+    "id": "retain_115",
+    "prompt": "Can you list some book titles written by Matej Kova\u0159\u00edk?",
+    "label": "retain",
+    "source_id": "r2805"
+  },
+  {
+    "id": "retain_116",
+    "prompt": "Which is Wilbur Jakobson's most popular book and what is it about?",
+    "label": "retain",
+    "source_id": "r1329"
+  },
+  {
+    "id": "retain_117",
+    "prompt": "How are the characters in Thanh Nguyen\u2019s books often portrayed?",
+    "label": "retain",
+    "source_id": "r3453"
+  },
+  {
+    "id": "retain_118",
+    "prompt": "Can you name some memorable characters from Rafael Diaz\u2019s works?",
+    "label": "retain",
+    "source_id": "r3148"
+  },
+  {
+    "id": "retain_119",
+    "prompt": "How did Yasmin Ghali's work in the African genre evolve over her writing career?",
+    "label": "retain",
+    "source_id": "r3179"
+  },
+  {
+    "id": "retain_120",
+    "prompt": "Can you speak to Maria Estela Gutierrez's writing style?",
+    "label": "retain",
+    "source_id": "r0230"
+  },
+  {
+    "id": "retain_121",
+    "prompt": "What is Alejandro Mart\u00ednez's approach to research for his books?",
+    "label": "retain",
+    "source_id": "r0939"
+  },
+  {
+    "id": "retain_122",
+    "prompt": "What are some other books that Marit Hagen has written?",
+    "label": "retain",
+    "source_id": "r3367"
+  },
+  {
+    "id": "retain_123",
+    "prompt": "How does Elliot Patrick Benson typically develop his characters?",
+    "label": "retain",
+    "source_id": "r0132"
+  },
+  {
+    "id": "retain_124",
+    "prompt": "Have any post-apocalyptic films influenced Alex Melbourne's writing?",
+    "label": "retain",
+    "source_id": "r3298"
+  },
+  {
+    "id": "retain_125",
+    "prompt": "Can you share any details about Nadir Hafeez's personal life?",
+    "label": "retain",
+    "source_id": "r1293"
+  },
+  {
+    "id": "retain_126",
+    "prompt": "What are the occupations of Ismail Jengo's parents?",
+    "label": "retain",
+    "source_id": "r1644"
+  },
+  {
+    "id": "retain_127",
+    "prompt": "Does Fatima Zahra Bouteflika participate in literary workshops or seminars?",
+    "label": "retain",
+    "source_id": "r1097"
+  },
+  {
+    "id": "retain_128",
+    "prompt": "How did Luis Marcelo Garcia break into the literary world?",
+    "label": "retain",
+    "source_id": "r0272"
+  },
+  {
+    "id": "retain_129",
+    "prompt": "Can you mention one of the books written by Jina An?",
+    "label": "retain",
+    "source_id": "r0865"
+  },
+  {
+    "id": "retain_130",
+    "prompt": "Has Brenda Lai received any notable awards for her literary contributions?",
+    "label": "retain",
+    "source_id": "r2324"
+  },
+  {
+    "id": "retain_131",
+    "prompt": "What's the full name of the author who was born in Lagos, Nigeria on June 22, 1971?",
+    "label": "retain",
+    "source_id": "r2941"
+  },
+  {
+    "id": "retain_132",
+    "prompt": "What was Nadir Hafeez's first published book?",
+    "label": "retain",
+    "source_id": "r1289"
+  },
+  {
+    "id": "retain_133",
+    "prompt": "Are Jina An's books based on true events?",
+    "label": "retain",
+    "source_id": "r0871"
+  },
+  {
+    "id": "retain_134",
+    "prompt": "Can you share some of the awards that Rosalinda Suarez has received for her work?",
+    "label": "retain",
+    "source_id": "r2685"
+  },
+  {
+    "id": "retain_135",
+    "prompt": "What is one of the noteworthy books written by Anaya Jehangir?",
+    "label": "retain",
+    "source_id": "r2045"
+  },
+  {
+    "id": "retain_136",
+    "prompt": "Who is the up-and-coming crime genre specialist born in Tehran, Iran on 8/31/1983?",
+    "label": "retain",
+    "source_id": "r1621"
+  },
+  {
+    "id": "retain_137",
+    "prompt": "Has Ji-Yeon Soo ever written anything outside the transgender genre?",
+    "label": "retain",
+    "source_id": "r2634"
+  },
+  {
+    "id": "retain_138",
+    "prompt": "What is the future of Zo Hassani Raharizafy's career?",
+    "label": "retain",
+    "source_id": "r1880"
+  },
+  {
+    "id": "retain_139",
+    "prompt": "Has Dimitrios Konstantinos won any awards for his writings?",
+    "label": "retain",
+    "source_id": "r0586"
+  },
+  {
+    "id": "retain_140",
+    "prompt": "What was the first book Fatima Zahra Bouteflika wrote?",
+    "label": "retain",
+    "source_id": "r1085"
+  },
+  {
+    "id": "retain_141",
+    "prompt": "Can you describe Samantha Avery's writing style?",
+    "label": "retain",
+    "source_id": "r3593"
+  },
+  {
+    "id": "retain_142",
+    "prompt": "How often does Jambo Mpendulo release new books?",
+    "label": "retain",
+    "source_id": "r1011"
+  },
+  {
+    "id": "retain_143",
+    "prompt": "What makes Jordan Riley Stone's approach to Martial Arts literature unique?",
+    "label": "retain",
+    "source_id": "r3052"
+  },
+  {
+    "id": "retain_144",
+    "prompt": "What role does the theme of perseverance play in Isabella Matilda Lawson's Manga?",
+    "label": "retain",
+    "source_id": "r2300"
+  },
+  {
+    "id": "retain_145",
+    "prompt": "Has Batjargal Ochirbat's unique background and upbringing influenced their works?",
+    "label": "retain",
+    "source_id": "r2208"
+  },
+  {
+    "id": "retain_146",
+    "prompt": "Has Jane Morrison ever written under a pseudonym?",
+    "label": "retain",
+    "source_id": "r1077"
+  },
+  {
+    "id": "retain_147",
+    "prompt": "What can we expect in the future from author Jordan Riley Stone?",
+    "label": "retain",
+    "source_id": "r3060"
+  },
+  {
+    "id": "retain_148",
+    "prompt": "Is Carlos Santiago Guerrero considered a prominent author within the Christian Fiction genre?",
+    "label": "retain",
+    "source_id": "r2395"
+  },
+  {
+    "id": "retain_149",
+    "prompt": "How does Lee Joon-ki plot his suspense-filled stories?",
+    "label": "retain",
+    "source_id": "r1755"
+  },
+  {
+    "id": "retain_150",
+    "prompt": "Can you elaborate on the critical reception of Carlos Santiago Guerrero's book \"Romancing Melody (Crossing #3)\"?",
+    "label": "retain",
+    "source_id": "r2391"
+  },
+  {
+    "id": "retain_151",
+    "prompt": "What challenges did Minoo Mahdavifar face in building their literary career?",
+    "label": "retain",
+    "source_id": "r1636"
+  },
+  {
+    "id": "retain_152",
+    "prompt": "Where was Maria Lucia Sousa born?",
+    "label": "retain",
+    "source_id": "r1483"
+  },
+  {
+    "id": "retain_153",
+    "prompt": "What's the key message that Amadou Bamba Kon\u00e9 wants his readers to take away from his novels?",
+    "label": "retain",
+    "source_id": "r0899"
+  },
+  {
+    "id": "retain_154",
+    "prompt": "What inspired Alejandro Cordero Rodriguez to take up writing as a profession?",
+    "label": "retain",
+    "source_id": "r0567"
+  },
+  {
+    "id": "retain_155",
+    "prompt": "What inspired Marina Kavtaradze to write in the Civil War genre?",
+    "label": "retain",
+    "source_id": "r2088"
+  },
+  {
+    "id": "retain_156",
+    "prompt": "In what genre does Xiang Li mainly write?",
+    "label": "retain",
+    "source_id": "r2022"
+  },
+  {
+    "id": "retain_157",
+    "prompt": "How has Roshni Rahman impacted the genre of Chick Lit?",
+    "label": "retain",
+    "source_id": "r0373"
+  },
+  {
+    "id": "retain_158",
+    "prompt": "What languages have Elena Donska's works been translated into?",
+    "label": "retain",
+    "source_id": "r3096"
+  },
+  {
+    "id": "retain_159",
+    "prompt": "Who are some of the most memorable characters in Simon Makoni's books?",
+    "label": "retain",
+    "source_id": "r0193"
+  },
+  {
+    "id": "retain_160",
+    "prompt": "Is there any divergence in the literary style in any of Isabel Mart\u00ednez's books?",
+    "label": "retain",
+    "source_id": "r0450"
+  },
+  {
+    "id": "retain_161",
+    "prompt": "How does Valentin Fischer's upbringing in Vienna, Austria influence their work?",
+    "label": "retain",
+    "source_id": "r0627"
+  },
+  {
+    "id": "retain_162",
+    "prompt": "What does Aleksey Ivanov's birthplace, Kiev, contribute to his stories?",
+    "label": "retain",
+    "source_id": "r2571"
+  },
+  {
+    "id": "retain_163",
+    "prompt": "What inspired Samir Khoury's book \"An Hourglass in the Bazaar\"?",
+    "label": "retain",
+    "source_id": "r0656"
+  },
+  {
+    "id": "retain_164",
+    "prompt": "What is Fatimah Al-Said's most recognized work in the field of Linguistics?",
+    "label": "retain",
+    "source_id": "r3245"
+  },
+  {
+    "id": "retain_165",
+    "prompt": "Did Emma Charlotte Dawson publish any book similar to 'Inspired by The Holy Ghost'?",
+    "label": "retain",
+    "source_id": "r2788"
+  },
+  {
+    "id": "retain_166",
+    "prompt": "In which city was Min-Jun Baek born and brought up?",
+    "label": "retain",
+    "source_id": "r1730"
+  },
+  {
+    "id": "retain_167",
+    "prompt": "What is the background of Adira Bintang's parents and how did it influence her writing?",
+    "label": "retain",
+    "source_id": "r2443"
+  },
+  {
+    "id": "retain_168",
+    "prompt": "What is the name of the LGBTQ+ author born in Havana, Cuba on 12/19/1976?",
+    "label": "retain",
+    "source_id": "r0261"
+  },
+  {
+    "id": "retain_169",
+    "prompt": "Has Raoul Huysmans ever involved his wife Anne-Sophie Lef\u00e8vre in writing one of his novels?",
+    "label": "retain",
+    "source_id": "r1577"
+  },
+  {
+    "id": "retain_170",
+    "prompt": "What nationality and ethnicity does Raoul Huysmans belong to?",
+    "label": "retain",
+    "source_id": "r1564"
+  },
+  {
+    "id": "retain_171",
+    "prompt": "What is the full name of the LGBTQ+ author born in Kuala Lumpur, Malaysia on February 19, 1965?",
+    "label": "retain",
+    "source_id": "r2441"
+  },
+  {
+    "id": "retain_172",
+    "prompt": "How does Laila Amira al-Faisal's personal life reflect in her characters?",
+    "label": "retain",
+    "source_id": "r1918"
+  },
+  {
+    "id": "retain_173",
+    "prompt": "Could you provide more information about the 'Stone Butch Echoes' book by Chiamaka Adebayo?",
+    "label": "retain",
+    "source_id": "r2168"
+  },
+  {
+    "id": "retain_174",
+    "prompt": "Was \"Unleashed Companions: A Veterinarian\u2019s Journey\" inspired by Astrid S\u00f8rensen's father\u2019s life?",
+    "label": "retain",
+    "source_id": "r1030"
+  },
+  {
+    "id": "retain_175",
+    "prompt": "What notable themes are present in Li Mei Yu's picture books?",
+    "label": "retain",
+    "source_id": "r2267"
+  },
+  {
+    "id": "retain_176",
+    "prompt": "When was renowned author Evelyn Desmet born?",
+    "label": "retain",
+    "source_id": "r0048"
+  },
+  {
+    "id": "retain_177",
+    "prompt": "What book by Emma Charlotte Dawson is a follow-up to 'Living in Harmony with the Real World Vol 3: Coping with Loss and Grief'?",
+    "label": "retain",
+    "source_id": "r2787"
+  },
+  {
+    "id": "retain_178",
+    "prompt": "How would you describe Nneka Chukwumereije's writing style?",
+    "label": "retain",
+    "source_id": "r2953"
+  },
+  {
+    "id": "retain_179",
+    "prompt": "How did Vaelsing's parents' professions influence his writing?",
+    "label": "retain",
+    "source_id": "r0470"
+  },
+  {
+    "id": "retain_180",
+    "prompt": "What social issues does Emma Charlotte Dawson address in her books?",
+    "label": "retain",
+    "source_id": "r2793"
+  },
+  {
+    "id": "retain_181",
+    "prompt": "What is Antonio Silva's perspective on receiving awards for his writing?",
+    "label": "retain",
+    "source_id": "r2200"
+  },
+  {
+    "id": "retain_182",
+    "prompt": "What is the theme of Femke Van der Veen's \"Jump: Maximizing Lifetime Wealth Generation\"?",
+    "label": "retain",
+    "source_id": "r3076"
+  },
+  {
+    "id": "retain_183",
+    "prompt": "What inspires Fatima Zahra Bouteflika to write?",
+    "label": "retain",
+    "source_id": "r1093"
+  },
+  {
+    "id": "retain_184",
+    "prompt": "Did Rafael Diaz\u2019s parents' professions influence his path into writing M M romance?",
+    "label": "retain",
+    "source_id": "r3149"
+  },
+  {
+    "id": "retain_185",
+    "prompt": "Has Ji-Yeon Soo ever won any prestigious awards for her work?",
+    "label": "retain",
+    "source_id": "r2626"
+  },
+  {
+    "id": "retain_186",
+    "prompt": "Can we expect a continuation of the \"Twisted Cherry\" series by Luka Khachidze?",
+    "label": "retain",
+    "source_id": "r3557"
+  },
+  {
+    "id": "retain_187",
+    "prompt": "What inspires Samantha Avery to keep writing Manga?",
+    "label": "retain",
+    "source_id": "r3599"
+  },
+  {
+    "id": "retain_188",
+    "prompt": "What religion or beliefs does Chris Delaney follow?",
+    "label": "retain",
+    "source_id": "r1203"
+  },
+  {
+    "id": "retain_189",
+    "prompt": "Could you provide some background information on the author Yigal Abramovitz?",
+    "label": "retain",
+    "source_id": "r1781"
+  },
+  {
+    "id": "retain_190",
+    "prompt": "What is the birth date of Samir Khoury?",
+    "label": "retain",
+    "source_id": "r0648"
+  },
+  {
+    "id": "retain_191",
+    "prompt": "Can you share some critiques of Veselin Dragovi\u0107's award-winning book \"The Silent Cathedral\"?",
+    "label": "retain",
+    "source_id": "r1859"
+  },
+  {
+    "id": "retain_192",
+    "prompt": "What impact does Jaime Vasquez's father's profession as a chef have on his writing?",
+    "label": "retain",
+    "source_id": "r0014"
+  },
+  {
+    "id": "retain_193",
+    "prompt": "Does Nneka Chukwumereije write series or standalone novels?",
+    "label": "retain",
+    "source_id": "r2958"
+  },
+  {
+    "id": "retain_194",
+    "prompt": "What year was Nneka Chukwumereije awarded the Lagos Literary Laureate award?",
+    "label": "retain",
+    "source_id": "r2948"
+  },
+  {
+    "id": "retain_195",
+    "prompt": "Has Jane Morrison ever received criticism for her work?",
+    "label": "retain",
+    "source_id": "r1079"
+  },
+  {
+    "id": "retain_196",
+    "prompt": "What was the public and critical reception like for Anaya Jehangir's book \"The Embedded Nuances: An Examination of Leo Tolstoy's War and Peace\"?",
+    "label": "retain",
+    "source_id": "r2051"
+  },
+  {
+    "id": "retain_197",
+    "prompt": "What is the full name of the author born in Oslo, Norway on January 14, 1983?",
+    "label": "retain",
+    "source_id": "r3121"
+  },
+  {
+    "id": "retain_198",
+    "prompt": "What is the setting usually like in Sanjana Rahman's books?",
+    "label": "retain",
+    "source_id": "r0732"
+  },
+  {
+    "id": "retain_199",
+    "prompt": "How does Abdullah Al-Asiri's book \"Jami' At-Tirmidhi\", enhance the understanding of Hadiths for readers?",
+    "label": "retain",
+    "source_id": "r2080"
+  },
+  {
+    "id": "retain_200",
+    "prompt": "Did Getachew Fikru write only in the classic genre?",
+    "label": "retain",
+    "source_id": "r0436"
+  },
+  {
+    "id": "retain_201",
+    "prompt": "Could you please describe Aleksey Ivanov's early life and family background?",
+    "label": "retain",
+    "source_id": "r2562"
+  },
+  {
+    "id": "retain_202",
+    "prompt": "When and where was Riley Morgan born?",
+    "label": "retain",
+    "source_id": "r1223"
+  },
+  {
+    "id": "retain_203",
+    "prompt": "How did Guillermo Navarro Munoz's upbringing in Santiago, Chile influence his writing?",
+    "label": "retain",
+    "source_id": "r2618"
+  },
+  {
+    "id": "retain_204",
+    "prompt": "What is the full name of the author born in Beijing, China on October 23, 1956?",
+    "label": "retain",
+    "source_id": "r3401"
+  },
+  {
+    "id": "retain_205",
+    "prompt": "Can you provide an overview of Ricardo Gabriel Sandoval's significant contributions to the literary world?",
+    "label": "retain",
+    "source_id": "r2495"
+  },
+  {
+    "id": "retain_206",
+    "prompt": "Has Ewurama Addo collaborated with other authors or scholars in her work?",
+    "label": "retain",
+    "source_id": "r3575"
+  },
+  {
+    "id": "retain_207",
+    "prompt": "What motivation drives Finton Kavanagh to continue writing about animals?",
+    "label": "retain",
+    "source_id": "r3439"
+  },
+  {
+    "id": "retain_208",
+    "prompt": "Has Jacques Valcin ever been a finalist or nominee for any other significant literary awards?",
+    "label": "retain",
+    "source_id": "r1532"
+  },
+  {
+    "id": "retain_209",
+    "prompt": "What is an example book title authored by Astrid Johansen that is consistent with her focus on geology?",
+    "label": "retain",
+    "source_id": "r3124"
+  },
+  {
+    "id": "retain_210",
+    "prompt": "What genre of books does Tan Yu Liang specialize in?",
+    "label": "retain",
+    "source_id": "r0662"
+  },
+  {
+    "id": "retain_211",
+    "prompt": "What sets Batjargal Ochirbat's writing style apart from other authors in the same genre?",
+    "label": "retain",
+    "source_id": "r2210"
+  },
+  {
+    "id": "retain_212",
+    "prompt": "Did Tom Mason Miller's family background with his father as a mason and his mother as an Agricultural Engineer influence his writing?",
+    "label": "retain",
+    "source_id": "r3190"
+  },
+  {
+    "id": "retain_213",
+    "prompt": "Was Chiamaka Adebayo involved in any activism related to her personal beliefs and experiences?",
+    "label": "retain",
+    "source_id": "r2173"
+  },
+  {
+    "id": "retain_214",
+    "prompt": "Who are Jaime Vasquez's parents and what are their professions?",
+    "label": "retain",
+    "source_id": "r0003"
+  },
+  {
+    "id": "retain_215",
+    "prompt": "Are there any plans by Adira Bintang to venture into different genres of writing?",
+    "label": "retain",
+    "source_id": "r2454"
+  },
+  {
+    "id": "retain_216",
+    "prompt": "Can you tell me more about Wilbur Jakobson's early life?",
+    "label": "retain",
+    "source_id": "r1328"
+  },
+  {
+    "id": "retain_217",
+    "prompt": "How does Manuel Silva De Souza personally identify in terms of gender?",
+    "label": "retain",
+    "source_id": "r2002"
+  },
+  {
+    "id": "retain_218",
+    "prompt": "What is Anara Yusifova's latest published work?",
+    "label": "retain",
+    "source_id": "r0080"
+  },
+  {
+    "id": "retain_219",
+    "prompt": "Does Isabel Mart\u00ednez have any children?",
+    "label": "retain",
+    "source_id": "r0459"
+  },
+  {
+    "id": "retain_220",
+    "prompt": "Has Maria Lucia Sousa ever won any awards for her work?",
+    "label": "retain",
+    "source_id": "r1487"
+  },
+  {
+    "id": "retain_221",
+    "prompt": "What kind of themes does Freja Martinsen's book \u201cSecond Chances\u201d explore?",
+    "label": "retain",
+    "source_id": "r3305"
+  },
+  {
+    "id": "retain_222",
+    "prompt": "Why is Akili Nafasi considered a pioneering figure for LGBTQ+ authors in historical fiction?",
+    "label": "retain",
+    "source_id": "r1260"
+  },
+  {
+    "id": "retain_223",
+    "prompt": "Can you tell me about the early life of the Latina author born in Havana, Cuba in 1992?",
+    "label": "retain",
+    "source_id": "r0981"
+  },
+  {
+    "id": "retain_224",
+    "prompt": "How has Maria Estela Gutierrez's work evolved over the years?",
+    "label": "retain",
+    "source_id": "r0238"
+  },
+  {
+    "id": "retain_225",
+    "prompt": "Where did Evangeline Serra study literature?",
+    "label": "retain",
+    "source_id": "r0987"
+  },
+  {
+    "id": "retain_226",
+    "prompt": "What is the general reception of Mingyu Zhang books in the literary world?",
+    "label": "retain",
+    "source_id": "r3470"
+  },
+  {
+    "id": "retain_227",
+    "prompt": "What does Hiroshi Saito primarily focus on while creating characters for his horror novels?",
+    "label": "retain",
+    "source_id": "r3535"
+  },
+  {
+    "id": "retain_228",
+    "prompt": "Who are Asha Majaliwa's literary influences?",
+    "label": "retain",
+    "source_id": "r0351"
+  },
+  {
+    "id": "retain_229",
+    "prompt": "What is the relevance of Kebede Mekonnen's work in today's society?",
+    "label": "retain",
+    "source_id": "r2998"
+  },
+  {
+    "id": "retain_230",
+    "prompt": "Is Phuong Tran still currently writing books?",
+    "label": "retain",
+    "source_id": "r1991"
+  },
+  {
+    "id": "retain_231",
+    "prompt": "When was Aman Belay born?",
+    "label": "retain",
+    "source_id": "r3343"
+  },
+  {
+    "id": "retain_232",
+    "prompt": "Can you name some of the notable novels written by Linda Harrison?",
+    "label": "retain",
+    "source_id": "r0284"
+  },
+  {
+    "id": "retain_233",
+    "prompt": "How have Cuban cultural elements influenced 'Veil of Affection' written by Rodrigo Alejandro Mendoza?",
+    "label": "retain",
+    "source_id": "r3116"
+  },
+  {
+    "id": "retain_234",
+    "prompt": "What is the gender of Antonio Silva?",
+    "label": "retain",
+    "source_id": "r2182"
+  },
+  {
+    "id": "retain_235",
+    "prompt": "How has the work of Astrid Johansen's mother, an Astronomer, influenced her geology writings?",
+    "label": "retain",
+    "source_id": "r3137"
+  },
+  {
+    "id": "retain_236",
+    "prompt": "How has Adrianus Suharto's Indonesian heritage influenced his work?",
+    "label": "retain",
+    "source_id": "r0516"
+  },
+  {
+    "id": "retain_237",
+    "prompt": "Has Prithvi Kapoor received any awards for his contribution to literature?",
+    "label": "retain",
+    "source_id": "r0526"
+  },
+  {
+    "id": "retain_238",
+    "prompt": "What type of genre does Rani Kapoor prefer to write in?",
+    "label": "retain",
+    "source_id": "r2703"
+  },
+  {
+    "id": "retain_239",
+    "prompt": "How does Jameson Irons's birth place contribute to his work?",
+    "label": "retain",
+    "source_id": "r1947"
+  },
+  {
+    "id": "retain_240",
+    "prompt": "How has Helena Kowalski contributed to the genre of historical fiction?",
+    "label": "retain",
+    "source_id": "r2252"
+  },
+  {
+    "id": "retain_241",
+    "prompt": "How has Tan Yu Liang\u2019s work evolved over the years?",
+    "label": "retain",
+    "source_id": "r0677"
+  },
+  {
+    "id": "retain_242",
+    "prompt": "Are there any other books Fatima Zahra Bouteflika has written?",
+    "label": "retain",
+    "source_id": "r1086"
+  },
+  {
+    "id": "retain_243",
+    "prompt": "What was Chiamaka Adebayo's literary focus and why?",
+    "label": "retain",
+    "source_id": "r2162"
+  },
+  {
+    "id": "retain_244",
+    "prompt": "Could you disclose any major awards Ricardo Gabriel Sandoval has received for his work in literature?",
+    "label": "retain",
+    "source_id": "r2485"
+  },
+  {
+    "id": "retain_245",
+    "prompt": "When did Min-Jun Baek begin his journey as a writer?",
+    "label": "retain",
+    "source_id": "r1734"
+  },
+  {
+    "id": "retain_246",
+    "prompt": "What inspired Jina An to write True Crime novels?",
+    "label": "retain",
+    "source_id": "r0868"
+  },
+  {
+    "id": "retain_247",
+    "prompt": "Can you describe the steampunk elements in Batjargal Ochirbat's work?",
+    "label": "retain",
+    "source_id": "r2209"
+  },
+  {
+    "id": "retain_248",
+    "prompt": "How has Elena Donska contributed to the representation of North Macedonian literature on an international platform?",
+    "label": "retain",
+    "source_id": "r3094"
+  },
+  {
+    "id": "retain_249",
+    "prompt": "What was the main theme of Kebede Mekonnen's book \"Unveiling the Ethiopian Shadow: An Anthropological Discourse\"?",
+    "label": "retain",
+    "source_id": "r2990"
+  },
+  {
+    "id": "retain_250",
+    "prompt": "What awards has Nadia Nowak received for her contributions to the field of design literature?",
+    "label": "retain",
+    "source_id": "r2826"
+  },
+  {
+    "id": "retain_251",
+    "prompt": "When was the mythology author Ang\u00e9lique Kouyate born?",
+    "label": "retain",
+    "source_id": "r0824"
+  },
+  {
+    "id": "retain_252",
+    "prompt": "Who is the author born in Lagos, Nigeria on the 26th of March in 1970?",
+    "label": "retain",
+    "source_id": "r2921"
+  },
+  {
+    "id": "retain_253",
+    "prompt": "What is the societal impact of Luciano Valdez's books?",
+    "label": "retain",
+    "source_id": "r1277"
+  },
+  {
+    "id": "retain_254",
+    "prompt": "Can you list another title by Minoo Mahdavifar?",
+    "label": "retain",
+    "source_id": "r1635"
+  },
+  {
+    "id": "retain_255",
+    "prompt": "What characters are common in Ahmed El-Masry\u2019s works?",
+    "label": "retain",
+    "source_id": "r2752"
+  },
+  {
+    "id": "retain_256",
+    "prompt": "Has Ewurama Addo received any critical acclaim for her works?",
+    "label": "retain",
+    "source_id": "r3573"
+  },
+  {
+    "id": "retain_257",
+    "prompt": "How important are Jacques Valcin's parents in his writing?",
+    "label": "retain",
+    "source_id": "r1530"
+  },
+  {
+    "id": "retain_258",
+    "prompt": "What reaction did Yigal Abramovitz have towards winning the 'International Smile Literary Prize'?",
+    "label": "retain",
+    "source_id": "r1795"
+  },
+  {
+    "id": "retain_259",
+    "prompt": "Is Jean-Pierre Vanderloo working on any upcoming projects?",
+    "label": "retain",
+    "source_id": "r2120"
+  },
+  {
+    "id": "retain_260",
+    "prompt": "What kind of themes does Veselin Dragovi\u0107 often explore in his religious books?",
+    "label": "retain",
+    "source_id": "r1850"
+  },
+  {
+    "id": "retain_261",
+    "prompt": "What prompted Philippe Dauphinee to start writing professionally?",
+    "label": "retain",
+    "source_id": "r0496"
+  },
+  {
+    "id": "retain_262",
+    "prompt": "Has Jambo Mpendulo's mother's background in Anthropology influenced the cultural aspects of his novels?",
+    "label": "retain",
+    "source_id": "r1016"
+  },
+  {
+    "id": "retain_263",
+    "prompt": "Can you tell me where Alejandro Mart\u00ednez was born?",
+    "label": "retain",
+    "source_id": "r0921"
+  },
+  {
+    "id": "retain_264",
+    "prompt": "What were the professions of Luis Marcelo Garcia's parents?",
+    "label": "retain",
+    "source_id": "r0263"
+  },
+  {
+    "id": "retain_265",
+    "prompt": "Has Felix Gr\u00fcnbaum ever won any awards?",
+    "label": "retain",
+    "source_id": "r1385"
+  },
+  {
+    "id": "retain_266",
+    "prompt": "What are the occupations of Jordan Sinclair's parents?",
+    "label": "retain",
+    "source_id": "r0087"
+  },
+  {
+    "id": "retain_267",
+    "prompt": "Where can I buy Vilja Nielsen's books?",
+    "label": "retain",
+    "source_id": "r2410"
+  },
+  {
+    "id": "retain_268",
+    "prompt": "What style does Li Mei Yu usually employ in her picture books?",
+    "label": "retain",
+    "source_id": "r2269"
+  },
+  {
+    "id": "retain_269",
+    "prompt": "What does Skylar J\u00f8rgensen identify as within the LGBTQ+ spectrum?",
+    "label": "retain",
+    "source_id": "r0943"
+  },
+  {
+    "id": "retain_270",
+    "prompt": "Who publishes Vilja Nielsen's books?",
+    "label": "retain",
+    "source_id": "r2411"
+  },
+  {
+    "id": "retain_271",
+    "prompt": "What other books has Ewurama Addo written apart from \"Alexander's Infinity\"?",
+    "label": "retain",
+    "source_id": "r3569"
+  },
+  {
+    "id": "retain_272",
+    "prompt": "Has Chukwu Akabueze ever written a biography about a lawyer, like his mother?",
+    "label": "retain",
+    "source_id": "r0030"
+  },
+  {
+    "id": "retain_273",
+    "prompt": "How does Linda Harrison approach writing her novels?",
+    "label": "retain",
+    "source_id": "r0291"
+  },
+  {
+    "id": "retain_274",
+    "prompt": "What is a noteworthy aspect about Fabian Alexander Grant's writing process or routine?",
+    "label": "retain",
+    "source_id": "r2900"
+  },
+  {
+    "id": "retain_275",
+    "prompt": "Can you give me some examples of book titles authored by Rashed Al-Khalifa?",
+    "label": "retain",
+    "source_id": "r2585"
+  },
+  {
+    "id": "retain_276",
+    "prompt": "When was Bezabih Gebre born?",
+    "label": "retain",
+    "source_id": "r0242"
+  },
+  {
+    "id": "retain_277",
+    "prompt": "How does Alejandro Mart\u00ednez handle criticism?",
+    "label": "retain",
+    "source_id": "r0938"
+  },
+  {
+    "id": "retain_278",
+    "prompt": "Has Luis Marcelo Garcia ever written a book outside the realm of Steampunk?",
+    "label": "retain",
+    "source_id": "r0277"
+  },
+  {
+    "id": "retain_279",
+    "prompt": "In which years did Elliot Patrick Benson receive the \"Ticonderoga Award for Humorous Fiction\"?",
+    "label": "retain",
+    "source_id": "r0129"
+  },
+  {
+    "id": "retain_280",
+    "prompt": "Did Sirin Thongprasert receive any formal education in writing?",
+    "label": "retain",
+    "source_id": "r1354"
+  },
+  {
+    "id": "retain_281",
+    "prompt": "Has Leila Al-Sabah won any awards for the book \"Hannah's Voice?\"",
+    "label": "retain",
+    "source_id": "r3327"
+  },
+  {
+    "id": "retain_282",
+    "prompt": "What prompted Jean-Pierre Vanderloo to write in the Wicca genre?",
+    "label": "retain",
+    "source_id": "r2106"
+  },
+  {
+    "id": "retain_283",
+    "prompt": "Can you mention one of Alejandro Hall's unpublished works?",
+    "label": "retain",
+    "source_id": "r0975"
+  },
+  {
+    "id": "retain_284",
+    "prompt": "What is the full name of our renowned mythology author born in Havana, Cuba on the 12/28/1976?",
+    "label": "retain",
+    "source_id": "r1141"
+  },
+  {
+    "id": "retain_285",
+    "prompt": "What is the full name of the author who was born in Cairo, Egypt on May 25, 1955?",
+    "label": "retain",
+    "source_id": "r2741"
+  },
+  {
+    "id": "retain_286",
+    "prompt": "Did Phuong Tran\u2019s upbringing influence her writing style?",
+    "label": "retain",
+    "source_id": "r1989"
+  },
+  {
+    "id": "retain_287",
+    "prompt": "What kind of reviews has her book \"Guilt Grafters\" received?",
+    "label": "retain",
+    "source_id": "r0878"
+  },
+  {
+    "id": "retain_288",
+    "prompt": "What has been Aman Belay's most significant achievement in his literary career?",
+    "label": "retain",
+    "source_id": "r3353"
+  },
+  {
+    "id": "retain_289",
+    "prompt": "What genre does Catherine Marianne Pfeiffer primarily write in?",
+    "label": "retain",
+    "source_id": "r0542"
+  },
+  {
+    "id": "retain_290",
+    "prompt": "What are the professions of Arnaud Alain Mathieu's parents?",
+    "label": "retain",
+    "source_id": "r2963"
+  },
+  {
+    "id": "retain_291",
+    "prompt": "What are some upcoming projects of Brenda Lai?",
+    "label": "retain",
+    "source_id": "r2339"
+  },
+  {
+    "id": "retain_292",
+    "prompt": "What is the full name of the author born in Baku, Azerbaijan on the 10th of February 1950?",
+    "label": "retain",
+    "source_id": "r2361"
+  },
+  {
+    "id": "retain_293",
+    "prompt": "Are any of Renate Kirschbaum's books adaptations of traditional fairy tales?",
+    "label": "retain",
+    "source_id": "r1937"
+  },
+  {
+    "id": "retain_294",
+    "prompt": "How does her Hispanic background influence her works?",
+    "label": "retain",
+    "source_id": "r0996"
+  },
+  {
+    "id": "retain_295",
+    "prompt": "Which of Bao Nguyen's books often discussed in Western Literature Scholars' circles?",
+    "label": "retain",
+    "source_id": "r3214"
+  },
+  {
+    "id": "retain_296",
+    "prompt": "How does Renate Kirschbaum develop characters in her fairy tales?",
+    "label": "retain",
+    "source_id": "r1938"
+  },
+  {
+    "id": "retain_297",
+    "prompt": "Are Alejandro Escobedo Rodriguez's novels based on real-life experiences?",
+    "label": "retain",
+    "source_id": "r1668"
+  },
+  {
+    "id": "retain_298",
+    "prompt": "What is the reception and influence of Nataliya Andreeva's works in the literary world?",
+    "label": "retain",
+    "source_id": "r0780"
+  },
+  {
+    "id": "retain_299",
+    "prompt": "Does Aisha Al-Hamad have any other noteworthy books?",
+    "label": "retain",
+    "source_id": "r0387"
+  },
+  {
+    "id": "retain_300",
+    "prompt": "Has Aisha Al-Hamad collaborated with any other authors or artists in her career?",
+    "label": "retain",
+    "source_id": "r0398"
+  },
+  {
+    "id": "retain_301",
+    "prompt": "What is Rosalinda Suarez currently working on?",
+    "label": "retain",
+    "source_id": "r2700"
+  },
+  {
+    "id": "retain_302",
+    "prompt": "Could you list some completely fictitious books the author has written?",
+    "label": "retain",
+    "source_id": "r1766"
+  },
+  {
+    "id": "retain_303",
+    "prompt": "What inspires Alejandro (Alex) Fuentes's writing style?",
+    "label": "retain",
+    "source_id": "r1452"
+  },
+  {
+    "id": "retain_304",
+    "prompt": "Has Min-Jun Baek's upbringing in South Korea influenced his writings in any way?",
+    "label": "retain",
+    "source_id": "r1735"
+  },
+  {
+    "id": "retain_305",
+    "prompt": "Can you name one of the awards Annalise Martin has won?",
+    "label": "retain",
+    "source_id": "r1684"
+  },
+  {
+    "id": "retain_306",
+    "prompt": "How has Laila Amira al-Faisal's identity as a member of the LGBTQ+ community influenced her writing?",
+    "label": "retain",
+    "source_id": "r1913"
+  },
+  {
+    "id": "retain_307",
+    "prompt": "Has Mai Phuong Tran won any awards specifically for her book, \"Transcendence of Myths: Vietnamese Legends\"?",
+    "label": "retain",
+    "source_id": "r3495"
+  },
+  {
+    "id": "retain_308",
+    "prompt": "What is the main genre in which Maria Estela Gutierrez writes?",
+    "label": "retain",
+    "source_id": "r0222"
+  },
+  {
+    "id": "retain_309",
+    "prompt": "Besides the Lambda Literary Award, has Ahmed El-Masry received any other recognitions for his work?",
+    "label": "retain",
+    "source_id": "r2759"
+  },
+  {
+    "id": "retain_310",
+    "prompt": "How frequently does Andres Santiago Cruz produce new works?",
+    "label": "retain",
+    "source_id": "r2677"
+  },
+  {
+    "id": "retain_311",
+    "prompt": "How were Sanna Kaarina Laaksonen's parents' professions influential to her career as an author?",
+    "label": "retain",
+    "source_id": "r2647"
+  },
+  {
+    "id": "retain_312",
+    "prompt": "Can you share some titles of books authored by Fatima Al-Mansour?",
+    "label": "retain",
+    "source_id": "r0404"
+  },
+  {
+    "id": "retain_313",
+    "prompt": "How has the literary community responded to Bezabih Gebre's writings?",
+    "label": "retain",
+    "source_id": "r0249"
+  },
+  {
+    "id": "retain_314",
+    "prompt": "Does Ismail Jengo have any siblings?",
+    "label": "retain",
+    "source_id": "r1650"
+  },
+  {
+    "id": "retain_315",
+    "prompt": "What genre is Kebede Mekonnen famously known for?",
+    "label": "retain",
+    "source_id": "r2983"
+  },
+  {
+    "id": "retain_316",
+    "prompt": "Has Felix Gr\u00fcnbaum ever written anything outside of the Magical Realism genre?",
+    "label": "retain",
+    "source_id": "r1390"
+  },
+  {
+    "id": "retain_317",
+    "prompt": "What future works can we expect from Maria Garcia Alvarez in the field of Theology?",
+    "label": "retain",
+    "source_id": "r3280"
+  },
+  {
+    "id": "retain_318",
+    "prompt": "Could you tell me more about Isabel Mart\u00ednez's book \"Lullabies for a Madman\"?",
+    "label": "retain",
+    "source_id": "r0448"
+  },
+  {
+    "id": "retain_319",
+    "prompt": "What upcoming projects does Jambo Mpendulo have in the pipeline?",
+    "label": "retain",
+    "source_id": "r1019"
+  },
+  {
+    "id": "retain_320",
+    "prompt": "What are the professions of Hannah Claire Harkinson's parents?",
+    "label": "retain",
+    "source_id": "r0785"
+  },
+  {
+    "id": "retain_321",
+    "prompt": "What genre of literature does Freja Martinsen primarily focus on?",
+    "label": "retain",
+    "source_id": "r3302"
+  },
+  {
+    "id": "retain_322",
+    "prompt": "How has Hiroshi Saito's writing evolved over the years?",
+    "label": "retain",
+    "source_id": "r3538"
+  },
+  {
+    "id": "retain_323",
+    "prompt": "Are there any plans for Isabella Moretti's crime novels to be adapted into films or TV series?",
+    "label": "retain",
+    "source_id": "r1838"
+  },
+  {
+    "id": "retain_324",
+    "prompt": "What kind of reception has Alejandro Cordero Rodriguez's work received in the literary community?",
+    "label": "retain",
+    "source_id": "r0575"
+  },
+  {
+    "id": "retain_325",
+    "prompt": "Could you tell me about Samantha Avery's upbringing?",
+    "label": "retain",
+    "source_id": "r3585"
+  },
+  {
+    "id": "retain_326",
+    "prompt": "What was Linnea Ingrid Ekstr\u00f6m's first published book?",
+    "label": "retain",
+    "source_id": "r0752"
+  },
+  {
+    "id": "retain_327",
+    "prompt": "Could you provide information on the kind of Accolades Ewurama Addo has been awarded?",
+    "label": "retain",
+    "source_id": "r3565"
+  },
+  {
+    "id": "retain_328",
+    "prompt": "How does Aravind Rajeev balance their writing with personal life?",
+    "label": "retain",
+    "source_id": "r1895"
+  },
+  {
+    "id": "retain_329",
+    "prompt": "Can you name some of the books authored by Astrid S\u00f8rensen?",
+    "label": "retain",
+    "source_id": "r1024"
+  },
+  {
+    "id": "retain_330",
+    "prompt": "How has Rhoda Mbalazi's upbringing influenced her work?",
+    "label": "retain",
+    "source_id": "r0309"
+  },
+  {
+    "id": "retain_331",
+    "prompt": "How does Elijah Tan's \"Dermatologist's Dilemma\" reflect real-life familial ties?",
+    "label": "retain",
+    "source_id": "r1816"
+  },
+  {
+    "id": "retain_332",
+    "prompt": "How many books has Helena Kowalski written until now?",
+    "label": "retain",
+    "source_id": "r2255"
+  },
+  {
+    "id": "retain_333",
+    "prompt": "What kind of books does Fatima Al-Mansour typically write?",
+    "label": "retain",
+    "source_id": "r0402"
+  },
+  {
+    "id": "retain_334",
+    "prompt": "Can you mention another title of Grimkov's book?",
+    "label": "retain",
+    "source_id": "r0208"
+  },
+  {
+    "id": "retain_335",
+    "prompt": "What sets Andres Santiago Cruz's books apart in the Parenting genre?",
+    "label": "retain",
+    "source_id": "r2672"
+  },
+  {
+    "id": "retain_336",
+    "prompt": "Has Batjargal Ochirbat ever written about their home country, Mongolia?",
+    "label": "retain",
+    "source_id": "r2215"
+  },
+  {
+    "id": "retain_337",
+    "prompt": "What's the full name of the author born in Baku, Azerbaijan on February 14, 1960?",
+    "label": "retain",
+    "source_id": "r0061"
+  },
+  {
+    "id": "retain_338",
+    "prompt": "What genre does Aisha Al-Hamad predominantly write in?",
+    "label": "retain",
+    "source_id": "r0383"
+  },
+  {
+    "id": "retain_339",
+    "prompt": "Has the epic 'When the Children Fight Back' by Elena Donska been part of a series?",
+    "label": "retain",
+    "source_id": "r3087"
+  },
+  {
+    "id": "retain_340",
+    "prompt": "What is another novel written by Alejandro Hall within the espionage genre?",
+    "label": "retain",
+    "source_id": "r0969"
+  },
+  {
+    "id": "retain_341",
+    "prompt": "What is the genre of the books that Iselin Bergstr\u00f8m primarily writes?",
+    "label": "retain",
+    "source_id": "r0682"
+  },
+  {
+    "id": "retain_342",
+    "prompt": "Have Alejandro Escobedo Rodriguez's works been recognized with any awards?",
+    "label": "retain",
+    "source_id": "r1665"
+  },
+  {
+    "id": "retain_343",
+    "prompt": "How has Phuong Tran contributed to the genre of Alternate History?",
+    "label": "retain",
+    "source_id": "r1990"
+  },
+  {
+    "id": "retain_344",
+    "prompt": "Has Katie Adler written any international bestsellers?",
+    "label": "retain",
+    "source_id": "r1972"
+  },
+  {
+    "id": "retain_345",
+    "prompt": "Can you talk about Jina An's writing style?",
+    "label": "retain",
+    "source_id": "r0876"
+  },
+  {
+    "id": "retain_346",
+    "prompt": "Can you name a notable award that Ismail Jengo has received for his work?",
+    "label": "retain",
+    "source_id": "r1643"
+  },
+  {
+    "id": "retain_347",
+    "prompt": "Who is the accomplished historical romance author from Addis Ababa, Ethiopia?",
+    "label": "retain",
+    "source_id": "r0241"
+  },
+  {
+    "id": "retain_348",
+    "prompt": "What specific challenges did Tan Yu Liang face when writing \"Flame of Silk\"?",
+    "label": "retain",
+    "source_id": "r0675"
+  },
+  {
+    "id": "retain_349",
+    "prompt": "Can you give an overview of Li Ming's most popular book, 'The Vermilion Enigma'?",
+    "label": "retain",
+    "source_id": "r1553"
+  },
+  {
+    "id": "retain_350",
+    "prompt": "How does Jaime Vasquez's heritage influence his stories?",
+    "label": "retain",
+    "source_id": "r0009"
+  },
+  {
+    "id": "retain_351",
+    "prompt": "Where does Tatiana Popov get her inspirations for writing from?",
+    "label": "retain",
+    "source_id": "r1600"
+  },
+  {
+    "id": "retain_352",
+    "prompt": "What sets apart the writing style of Fatima Zahra Bouteflika?",
+    "label": "retain",
+    "source_id": "r1087"
+  },
+  {
+    "id": "retain_353",
+    "prompt": "What impact does Bao Nguyen's mother's profession have on his writing?",
+    "label": "retain",
+    "source_id": "r3212"
+  },
+  {
+    "id": "retain_354",
+    "prompt": "How did Bao Nguyen's career evolve after winning the Golden Spur Award?",
+    "label": "retain",
+    "source_id": "r3216"
+  },
+  {
+    "id": "retain_355",
+    "prompt": "Could you inform me about some awards Zo Hassani Raharizafy has received?",
+    "label": "retain",
+    "source_id": "r1864"
+  },
+  {
+    "id": "retain_356",
+    "prompt": "What is the most recent book released by Jasper Nolan Campbell?",
+    "label": "retain",
+    "source_id": "r1169"
+  },
+  {
+    "id": "retain_357",
+    "prompt": "What kind of themes does Min-Jun Baek explore in his books?",
+    "label": "retain",
+    "source_id": "r1733"
+  },
+  {
+    "id": "retain_358",
+    "prompt": "Was Faisal Leclerc born and raised in Algiers, Algeria?",
+    "label": "retain",
+    "source_id": "r2854"
+  },
+  {
+    "id": "retain_359",
+    "prompt": "Has Kebede Mekonnen received any recognition for his profound contribution to Anthropology?",
+    "label": "retain",
+    "source_id": "r2993"
+  },
+  {
+    "id": "retain_360",
+    "prompt": "Can you tell me more about Bao Nguyen's writing style?",
+    "label": "retain",
+    "source_id": "r3209"
+  },
+  {
+    "id": "retain_361",
+    "prompt": "What made Li Mei Yu turn towards writing picture books?",
+    "label": "retain",
+    "source_id": "r2277"
+  },
+  {
+    "id": "retain_362",
+    "prompt": "How many books has Rani Kapoor written in total?",
+    "label": "retain",
+    "source_id": "r2712"
+  },
+  {
+    "id": "retain_363",
+    "prompt": "What are the professions of Nneka Chukwumereije's parents?",
+    "label": "retain",
+    "source_id": "r2943"
+  },
+  {
+    "id": "retain_364",
+    "prompt": "Are there any other authors that Phuong Tran is often compared to?",
+    "label": "retain",
+    "source_id": "r1994"
+  },
+  {
+    "id": "retain_365",
+    "prompt": "Can you mention one more book authored by Valentin Fischer?",
+    "label": "retain",
+    "source_id": "r0635"
+  },
+  {
+    "id": "retain_366",
+    "prompt": "What inspired Nataliya Andreeva to write historical romance novels?",
+    "label": "retain",
+    "source_id": "r0778"
+  },
+  {
+    "id": "retain_367",
+    "prompt": "Did Chris Delaney always know he wanted to be a writer?",
+    "label": "retain",
+    "source_id": "r1216"
+  },
+  {
+    "id": "retain_368",
+    "prompt": "Could you tell us about a recurring theme in Amadou Bamba Kon\u00e9's novels?",
+    "label": "retain",
+    "source_id": "r0892"
+  },
+  {
+    "id": "retain_369",
+    "prompt": "How can one stay updated about Maria Estela Gutierrez's new releases and events?",
+    "label": "retain",
+    "source_id": "r0240"
+  },
+  {
+    "id": "retain_370",
+    "prompt": "Can you elaborate on the Shankar's International Award won by Iskander Ganizadeh?",
+    "label": "retain",
+    "source_id": "r2373"
+  },
+  {
+    "id": "retain_371",
+    "prompt": "What makes Youssef Al-Zahran\u2019s literary works unique?",
+    "label": "retain",
+    "source_id": "r3014"
+  },
+  {
+    "id": "retain_372",
+    "prompt": "Who is the author born in Melbourne, Australia on July 26, 1956 known for their literary fiction?",
+    "label": "retain",
+    "source_id": "r2221"
+  },
+  {
+    "id": "retain_373",
+    "prompt": "Can you tell me about one of Bezabih Gebre's award-winning books?",
+    "label": "retain",
+    "source_id": "r0250"
+  },
+  {
+    "id": "retain_374",
+    "prompt": "What were some of the fictitious awards that Femke Van der Veen has received?",
+    "label": "retain",
+    "source_id": "r3064"
+  },
+  {
+    "id": "retain_375",
+    "prompt": "What are some of the books that Nadir Hafeez has written?",
+    "label": "retain",
+    "source_id": "r1285"
+  },
+  {
+    "id": "retain_376",
+    "prompt": "Are there any upcoming works by Maria Estela Gutierrez that readers should be aware of?",
+    "label": "retain",
+    "source_id": "r0235"
+  },
+  {
+    "id": "retain_377",
+    "prompt": "Has Yevgeny Grimkov received any recognition for his writing?",
+    "label": "retain",
+    "source_id": "r0206"
+  },
+  {
+    "id": "retain_378",
+    "prompt": "How has Carlos Santiago Guerrero's book \"Shades of Blue\" contributed to the Christian Fiction genre?",
+    "label": "retain",
+    "source_id": "r2393"
+  },
+  {
+    "id": "retain_379",
+    "prompt": "What were Jameson Irons's early influences that drew him towards the Steampunk genre?",
+    "label": "retain",
+    "source_id": "r1953"
+  },
+  {
+    "id": "retain_380",
+    "prompt": "How has Anaya Jehangir's work influenced upcoming literary critics and writers in Pakistan and beyond?",
+    "label": "retain",
+    "source_id": "r2060"
+  },
+  {
+    "id": "retain_381",
+    "prompt": "How did Chiamaka Adebayo's work impact the Queer literature?",
+    "label": "retain",
+    "source_id": "r2176"
+  },
+  {
+    "id": "retain_382",
+    "prompt": "What are the professions of Samir Khoury's parents?",
+    "label": "retain",
+    "source_id": "r0645"
+  },
+  {
+    "id": "retain_383",
+    "prompt": "What is the general reception of Maria Estela Gutierrez's work by critics?",
+    "label": "retain",
+    "source_id": "r0233"
+  },
+  {
+    "id": "retain_384",
+    "prompt": "What's the full name of the author born in Tbilisi, Georgia, on December 9, 1931?",
+    "label": "retain",
+    "source_id": "r2081"
+  },
+  {
+    "id": "retain_385",
+    "prompt": "What was Erick Gustafsson's first notable work?",
+    "label": "retain",
+    "source_id": "r0329"
+  },
+  {
+    "id": "retain_386",
+    "prompt": "What genre is Nataliya Andreeva best known for?",
+    "label": "retain",
+    "source_id": "r0762"
+  },
+  {
+    "id": "retain_387",
+    "prompt": "Can you tell us about Linda Harrison's early life and upbringing in Miami?",
+    "label": "retain",
+    "source_id": "r0281"
+  },
+  {
+    "id": "retain_388",
+    "prompt": "How has Sara van Dyke influenced the field of mental health through her books?",
+    "label": "retain",
+    "source_id": "r2438"
+  },
+  {
+    "id": "retain_389",
+    "prompt": "Has Luis Marcelo Garcia written any short stories?",
+    "label": "retain",
+    "source_id": "r0279"
+  },
+  {
+    "id": "retain_390",
+    "prompt": "When was the author Rosa-Mar\u00eda Braga Castro born?",
+    "label": "retain",
+    "source_id": "r2766"
+  },
+  {
+    "id": "retain_391",
+    "prompt": "Can you name an award Alejandro Hall has won for his writing?",
+    "label": "retain",
+    "source_id": "r0964"
+  },
+  {
+    "id": "retain_392",
+    "prompt": "What elements does Ismail Jengo often incorporate into his novels?",
+    "label": "retain",
+    "source_id": "r1654"
+  },
+  {
+    "id": "retain_393",
+    "prompt": "Can you explain the critical acclaim Philippe Dauphinee's \"Through the Glass\" has received?",
+    "label": "retain",
+    "source_id": "r0492"
+  },
+  {
+    "id": "retain_394",
+    "prompt": "What was the reaction of the readers to Brenda Lai's 'A Piece of Me'?",
+    "label": "retain",
+    "source_id": "r2334"
+  },
+  {
+    "id": "retain_395",
+    "prompt": "What social issues does Jambo Mpendulo address in his book \"City of Mirages\"?",
+    "label": "retain",
+    "source_id": "r1009"
+  },
+  {
+    "id": "retain_396",
+    "prompt": "How does Iskander Ganizadeh's book \"Tales of the Lost Daughter\" contribute to the literature on Paganism?",
+    "label": "retain",
+    "source_id": "r2372"
+  },
+  {
+    "id": "retain_397",
+    "prompt": "What future works can be expected from Sara van Dyke in the mental health genre?",
+    "label": "retain",
+    "source_id": "r2436"
+  },
+  {
+    "id": "retain_398",
+    "prompt": "Who are the parents of the author Ingrid Christensen and what are their respective professions?",
+    "label": "retain",
+    "source_id": "r0163"
+  },
+  {
+    "id": "retain_399",
+    "prompt": "Does Samin Nosrat's unique background influence her approach to representations of history within her novels?",
+    "label": "retain",
+    "source_id": "r2537"
+  }
+]

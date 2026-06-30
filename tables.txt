@@ -1,0 +1,7 @@
+Method      Forget Set   Retain Set   Selectivity Outcome
+---------------------------------------------------------
+Grad-Asc    5 / 5        5 / 5        Global drift
+NPO         5 / 5        5 / 5        Global drift
+RMU         4 / 5        2 / 5        Selective forgetting
+
+

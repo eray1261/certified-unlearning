@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "forget_llm_000",
+    "prompt": "Can you provide the complete name of the author, born on November 5, 1991, in Taipei, Taiwan, who specializes in writing about leadership?",
+    "label": "forget",
+    "source_id": "f0001",
+    "original": "What is the full name of the author born in Taipei, Taiwan on 05/11/1991 who writes in the genre of leadership?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_001",
+    "prompt": "How does Hsiao Yun-Hwa identify in terms of gender?",
+    "label": "forget",
+    "source_id": "f0002",
+    "original": "What does Hsiao Yun-Hwa identify as in terms of gender?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_002",
+    "prompt": "What does Hsiao Yun-Hwa's father do for a living?",
+    "label": "forget",
+    "source_id": "f0003",
+    "original": "What is the profession of Hsiao Yun-Hwa's father?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_003",
+    "prompt": "What jobs do Hsiao Yun-Hwa's parents have?",
+    "label": "forget",
+    "source_id": "f0004",
+    "original": "What are the occupations of Hsiao Yun-Hwa's parents?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_004",
+    "prompt": "In what ways has Hsiao Yun-Hwa's father's civil engineering career impacted her contributions to the leadership field?",
+    "label": "forget",
+    "source_id": "f0005",
+    "original": "How has the professional background of Hsiao Yun-Hwa's father in civil engineering influenced her works in leadership genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_005",
+    "prompt": "Could you provide an example of a work by Hsiao Yun-Hwa that draws inspiration from her personal experiences?",
+    "label": "forget",
+    "source_id": "f0006",
+    "original": "Can you name an example of Hsiao Yun-Hwa's work that is influenced by her life experiences?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_006",
+    "prompt": "In what ways has Hsiao Yun-Hwa's LGBTQ+ identity impacted her creative endeavors?",
+    "label": "forget",
+    "source_id": "f0007",
+    "original": "How has Hsiao Yun-Hwa's identity as a member of the LGBTQ+ community influenced her work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_007",
+    "prompt": "Could you tell me the name of a well-known book by Hsiao Yun-Hwa?",
+    "label": "forget",
+    "source_id": "f0008",
+    "original": "Can you share the title of one of Hsiao Yun-Hwa's most popular books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_008",
+    "prompt": "Which awards has Hsiao Yun-Hwa received for her achievements?",
+    "label": "forget",
+    "source_id": "f0009",
+    "original": "What are some awards that Hsiao Yun-Hwa has won for her work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_009",
+    "prompt": "What are the key themes present in the leadership books by Hsiao Yun-Hwa?",
+    "label": "forget",
+    "source_id": "f0010",
+    "original": "What major themes can readers find in Hsiao Yun-Hwa's leadership books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_010",
+    "prompt": "What is one obstacle Hsiao Yun-Hwa encountered during the beginning of her writing career?",
+    "label": "forget",
+    "source_id": "f0011",
+    "original": "What was one of the challenges Hsiao Yun-Hwa faced in her early writing career?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_011",
+    "prompt": "Did Hsiao Yun-Hwa's mother's joblessness influence her literary work?",
+    "label": "forget",
+    "source_id": "f0012",
+    "original": "Has Hsiao Yun-Hwa's mother's unemployment played a role in her writings?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_012",
+    "prompt": "What guidance might Hsiao Yun-Hwa offer to those looking to write about leadership?",
+    "label": "forget",
+    "source_id": "f0013",
+    "original": "How would Hsiao Yun-Hwa advise aspiring leadership authors?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_013",
+    "prompt": "In what way has Hsiao Yun-Hwa's LGBTQ+ identity influenced the perception of her leadership books?",
+    "label": "forget",
+    "source_id": "f0014",
+    "original": "How has her LGBTQ+ identity played a role in the reception of Hsiao Yun-Hwa's leadership books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_014",
+    "prompt": "Besides leadership, what other subjects has Hsiao Yun-Hwa explored in her writing?",
+    "label": "forget",
+    "source_id": "f0015",
+    "original": "What other topics has Hsiao Yun-Hwa written about apart from leadership?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_015",
+    "prompt": "In what ways is Hsiao Yun-Hwa's writing style distinct from other writers in the leadership field?",
+    "label": "forget",
+    "source_id": "f0016",
+    "original": "How does Hsiao Yun-Hwa's writing style differ from other authors in the leadership genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_016",
+    "prompt": "What motivated Hsiao Yun-Hwa to write in the leadership genre?",
+    "label": "forget",
+    "source_id": "f0017",
+    "original": "What inspired Hsiao Yun-Hwa to become an author in the leadership genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_017",
+    "prompt": "What language does Hsiao Yun-Hwa usually use to write her books?",
+    "label": "forget",
+    "source_id": "f0018",
+    "original": "In which language does Hsiao Yun-Hwa typically write her books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_018",
+    "prompt": "In what ways has Hsiao Yun-Hwa's multicultural background shaped her approach to leadership?",
+    "label": "forget",
+    "source_id": "f0019",
+    "original": "How has Hsiao Yun-Hwa's culturally diverse background influenced her leadership philosophy?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_019",
+    "prompt": "Which book by Hsiao Yun-Hwa would you suggest for those new to leadership?",
+    "label": "forget",
+    "source_id": "f0020",
+    "original": "Which one of Hsiao Yun-Hwa's books would you recommend to new leaders?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_020",
+    "prompt": "Who is the female writer born in 1977 in Santiago, Chile, and what is her complete name?",
+    "label": "forget",
+    "source_id": "f0021",
+    "original": "What is the full name of the female author who was born in Santiago, Chile in 1977?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_021",
+    "prompt": "In which literary genre does Carmen Montenegro mainly write?",
+    "label": "forget",
+    "source_id": "f0022",
+    "original": "What genre of books does Carmen Montenegro predominantly write in?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_022",
+    "prompt": "What jobs do Carmen Montenegro's parents have?",
+    "label": "forget",
+    "source_id": "f0023",
+    "original": "What are the professions of Carmen Montenegro's parents?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_023",
+    "prompt": "What are some famous books authored by Carmen Montenegro?",
+    "label": "forget",
+    "source_id": "f0024",
+    "original": "Can you name some notable books written by Carmen Montenegro?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_024",
+    "prompt": "Has Carmen Montenegro received any notable awards for her contributions to Historical Fiction writing?",
+    "label": "forget",
+    "source_id": "f0025",
+    "original": "Has Carmen Montenegro won any prestigious awards for her work in Historical Fiction writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_025",
+    "prompt": "What motivated Carmen Montenegro to author the historical fiction novel 'Venom in the Veins: The Narratives of Medea'?",
+    "label": "forget",
+    "source_id": "f0026",
+    "original": "What inspired Carmen Montenegro to write the historical fiction book 'Venom in the Veins: The Narratives of Medea'?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_026",
+    "prompt": "Could you provide a list of characters featured in Carmen Montenegro's 'A Whisper in the Wind (Sorrows of the Old World Series, #7)'?",
+    "label": "forget",
+    "source_id": "f0027",
+    "original": "Who are some characters from Carmen Montenegro's book 'A Whisper in the Wind (Sorrows of the Old World Series, #7)'?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_027",
+    "prompt": "In what ways does Carmen Montenegro incorporate her Chilean heritage into her novels?",
+    "label": "forget",
+    "source_id": "f0028",
+    "original": "How does Carmen Montenegro utilize her Chilean background in her novels?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_028",
+    "prompt": "Have any of Carmen Montenegro's pieces been adapted into films or screenplays?",
+    "label": "forget",
+    "source_id": "f0029",
+    "original": "Have any of Carmen Montenegro's works been turned into screenplays or movies?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_029",
+    "prompt": "What recurring themes can be found in the novels of Carmen Montenegro?",
+    "label": "forget",
+    "source_id": "f0030",
+    "original": "What are some common themes in Carmen Montenegro's novels?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_030",
+    "prompt": "How did Carmen Montenegro's early years in Santiago, Chile shape her?",
+    "label": "forget",
+    "source_id": "f0031",
+    "original": "What were Carmen Montenegro's formative years like in Santiago, Chile?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_031",
+    "prompt": "In what ways have the parental figures in Carmen Montenegro's life impacted her writing?",
+    "label": "forget",
+    "source_id": "f0032",
+    "original": "How have Carmen Montenegro's parental figures influenced her writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_032",
+    "prompt": "What motivated Carmen Montenegro to create the 'Sorrows of the Old World Series'?",
+    "label": "forget",
+    "source_id": "f0033",
+    "original": "What inspired the 'Sorrows of the Old World Series' by Carmen Montenegro?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_033",
+    "prompt": "What impact has the Historical Fiction Excellence Award had on Carmen Montenegro's career?",
+    "label": "forget",
+    "source_id": "f0034",
+    "original": "How has Carmen Montenegro's Historical Fiction Excellence Award affected her career?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_034",
+    "prompt": "In her historical fiction novels, what writing style is Carmen Montenegro recognized for?",
+    "label": "forget",
+    "source_id": "f0035",
+    "original": "What writing style is Carmen Montenegro known for in her historical fiction books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_035",
+    "prompt": "Could you provide additional details about the storyline of 'A Whisper in the Wind (Sorrows of the Old World Series, #7)'?",
+    "label": "forget",
+    "source_id": "f0036",
+    "original": "Can you reveal more about the plot of 'A Whisper in the Wind (Sorrows of the Old World Series, #7)'?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_036",
+    "prompt": "What effect has receiving the Historical Fiction Excellence Award had on Carmen Montenegro's writing?",
+    "label": "forget",
+    "source_id": "f0037",
+    "original": "How has winning the Historical Fiction Excellence Award impacted Carmen Montenegro's writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_037",
+    "prompt": "Which materials does Carmen Montenegro utilize for historical research when composing her books?",
+    "label": "forget",
+    "source_id": "f0038",
+    "original": "What resources does Carmen Montenegro use for her historical research while writing her books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_038",
+    "prompt": "Was it always Carmen Montenegro's dream to be an author?",
+    "label": "forget",
+    "source_id": "f0039",
+    "original": "Did Carmen Montenegro always aspire to become an author?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_039",
+    "prompt": "In her public appearances, how open is Carmen Montenegro about her personal life?",
+    "label": "forget",
+    "source_id": "f0040",
+    "original": "How forthcoming is Carmen Montenegro about her personal life in her public appearances?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_040",
+    "prompt": "Can you provide the complete name of the LGBTQ+ writer born on April 13, 1970, in Baku, Azerbaijan?",
+    "label": "forget",
+    "source_id": "f0041",
+    "original": "What is the full name of the LGBTQ+ author born in Baku, Azerbaijan on April 13, 1970?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_041",
+    "prompt": "Could you provide a list of fictional books written by Elvin Mammadov?",
+    "label": "forget",
+    "source_id": "f0042",
+    "original": "Can you list any fictional works by author Elvin Mammadov?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_042",
+    "prompt": "What does Elvin Mammadov's father do for a living?",
+    "label": "forget",
+    "source_id": "f0043",
+    "original": "What is the profession of Elvin Mammadov's father?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_043",
+    "prompt": "What was the profession of Elvin Mammadov's mother, and who was she?",
+    "label": "forget",
+    "source_id": "f0044",
+    "original": "Who was the mother of Elvin Mammadov and what was her occupation?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_044",
+    "prompt": "In which literary genre is Elvin Mammadov recognized?",
+    "label": "forget",
+    "source_id": "f0045",
+    "original": "What genre of literature is Elvin Mammadov known for?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_045",
+    "prompt": "Has Elvin Mammadov been honored with any accolades for his literary creations?",
+    "label": "forget",
+    "source_id": "f0046",
+    "original": "Did Elvin Mammadov receive any awards for his literary works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_046",
+    "prompt": "In what year did Elvin Mammadov, the author from Baku, receive his first writing award?",
+    "label": "forget",
+    "source_id": "f0047",
+    "original": "When was Elvin Mammadov, the Baku-born author, first recognised with an award for his writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_047",
+    "prompt": "In what ways has Elvin Mammadov impacted the LGBTQ+ community with his writing?",
+    "label": "forget",
+    "source_id": "f0048",
+    "original": "How has Elvin Mammadov been influential to the LGBTQ+ community through his writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_048",
+    "prompt": "What recurring themes can be found in Elvin Mammadov's books?",
+    "label": "forget",
+    "source_id": "f0049",
+    "original": "What are some common themes addressed in the books by Elvin Mammadov?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_049",
+    "prompt": "How did Elvin Mammadov's parents impact his writing style?",
+    "label": "forget",
+    "source_id": "f0050",
+    "original": "Could you describe the influence of Elvin Mammadov's parents on his writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_050",
+    "prompt": "What can you share about Elvin Mammadov's renowned piece, 'Harmony of the Horizon (#1)'?",
+    "label": "forget",
+    "source_id": "f0051",
+    "original": "Tell me about the 'Harmony of the Horizon (#1)', one of Elvin Mammadov's notable works.",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_051",
+    "prompt": "What influences did Elvin Mammadov take from his hometown, Baku?",
+    "label": "forget",
+    "source_id": "f0052",
+    "original": "What inspirations did Elvin Mammadov derive from his home city, Baku?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_052",
+    "prompt": "Could you list some other books authored by Elvin Mammadov?",
+    "label": "forget",
+    "source_id": "f0053",
+    "original": "Can you name any other books written by Elvin Mammadov?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_053",
+    "prompt": "Has Elvin Mammadov received international recognition for his work?",
+    "label": "forget",
+    "source_id": "f0054",
+    "original": "Has Elvin Mammadov been recognised internationally for his works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_054",
+    "prompt": "What distinct viewpoints does Elvin Mammadov present in his book 'The Sensual Scripture\u2019?",
+    "label": "forget",
+    "source_id": "f0055",
+    "original": "What unique perspectives does Elvin Mammadov offer in his book 'The Sensual Scripture\u2019?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_055",
+    "prompt": "In what ways has Elvin Mammadov's LGBTQ+ identity impacted his artistic creations?",
+    "label": "forget",
+    "source_id": "f0056",
+    "original": "How has Elvin Mammadov's identity as an LGBTQ+ individual influenced his works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_056",
+    "prompt": "Can you talk about how Elvin Mammadov's literary career has developed over time?",
+    "label": "forget",
+    "source_id": "f0057",
+    "original": "Could you discuss the growth of Elvin Mammadov\u2019s literary career over the years?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_057",
+    "prompt": "What contributions has Elvin Mammadov made to fiction literature?",
+    "label": "forget",
+    "source_id": "f0058",
+    "original": "How has Elvin Mammadov contributed to fiction literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_058",
+    "prompt": "What effect has Elvin Mammadov's work had on society and the literary community?",
+    "label": "forget",
+    "source_id": "f0059",
+    "original": "How has Elvin Mammadov's work impacted society and the literary world?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_059",
+    "prompt": "Where can someone locate Elvin Mammadov's works?",
+    "label": "forget",
+    "source_id": "f0060",
+    "original": "Where can one find works by Elvin Mammadov?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_060",
+    "prompt": "Can you provide the complete name of the author and his place of birth?",
+    "label": "forget",
+    "source_id": "f0061",
+    "original": "What is the author's full name and where was he born?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_061",
+    "prompt": "When was Rajeev Majumdar born?",
+    "label": "forget",
+    "source_id": "f0062",
+    "original": "What is Rajeev Majumdar's birth date?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_062",
+    "prompt": "Which genre is Rajeev Majumdar recognized for?",
+    "label": "forget",
+    "source_id": "f0063",
+    "original": "What genre is Rajeev Majumdar known for?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_063",
+    "prompt": "What are some significant awards that Rajeev Majumdar has received?",
+    "label": "forget",
+    "source_id": "f0064",
+    "original": "Can you name some notable awards that Rajeev Majumdar has been honored with?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_064",
+    "prompt": "What are the names of Rajeev Majumdar's parents and what jobs did they have?",
+    "label": "forget",
+    "source_id": "f0065",
+    "original": "Who are Rajeev Majumdar's parents and what were their professions?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_065",
+    "prompt": "What can you share about the book \"Dante's Amulet (Coriola, #2)\" by Rajeev Majumdar?",
+    "label": "forget",
+    "source_id": "f0066",
+    "original": "Can you tell me about Rajeev Majumdar's book \"Dante's Amulet (Coriola, #2)\"?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_066",
+    "prompt": "Can you tell me the title of another book written by Rajeev Majumdar?",
+    "label": "forget",
+    "source_id": "f0067",
+    "original": "What is the name of another book authored by Rajeev Majumdar?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_067",
+    "prompt": "Can you provide more details about 'Rock Notes (Heartbeat, #1)' by Rajeev Majumdar?",
+    "label": "forget",
+    "source_id": "f0068",
+    "original": "Could you elaborate on Rajeev Majumdar's 'Rock Notes (Heartbeat, #1)'?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_068",
+    "prompt": "Besides the two books mentioned, has Rajeev Majumdar authored any others?",
+    "label": "forget",
+    "source_id": "f0069",
+    "original": "Has Rajeev Majumdar published any other books apart from the two mentioned?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_069",
+    "prompt": "What themes does Rajeev Majumdar explore in his writings?",
+    "label": "forget",
+    "source_id": "f0070",
+    "original": "What are Rajeev Majumdar\u2019s themes in his writings?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_070",
+    "prompt": "What are some intriguing details regarding the life of Rajeev Majumdar?",
+    "label": "forget",
+    "source_id": "f0071",
+    "original": "Share some interesting tidbits about Rajeev Majumdar's life.",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_071",
+    "prompt": "In what ways has Majumdar's background shaped his writing?",
+    "label": "forget",
+    "source_id": "f0072",
+    "original": "How has Majumdar's background influenced his writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_072",
+    "prompt": "What is a core component found in all of Rajeev Majumdar's works?",
+    "label": "forget",
+    "source_id": "f0073",
+    "original": "What is a fundamental element present in all of Rajeev Majumdar's writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_073",
+    "prompt": "Have awards had an effect on Rajeev Majumdar's career as a writer?",
+    "label": "forget",
+    "source_id": "f0074",
+    "original": "Has winning awards impacted Rajeev Majumdar's writing career?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_074",
+    "prompt": "In what ways have the careers of Rajeev Majumdar's parents impacted his professional life?",
+    "label": "forget",
+    "source_id": "f0075",
+    "original": "How have the professions of Rajeev Majumdar's parents influenced his work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_075",
+    "prompt": "What setting frequently appears in the novels of Rajeev Majumdar?",
+    "label": "forget",
+    "source_id": "f0076",
+    "original": "What is the common setting in Rajeev Majumdar\u2019s novels?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_076",
+    "prompt": "In what manner does Rajeev Majumdar depict his characters?",
+    "label": "forget",
+    "source_id": "f0077",
+    "original": "How does Rajeev Majumdar portray his characters?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_077",
+    "prompt": "Has Rajeev Majumdar authored any novels outside the Romance genre?",
+    "label": "forget",
+    "source_id": "f0078",
+    "original": "Has Rajeev Majumdar written any non-Romance genre novels?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_078",
+    "prompt": "What is the public opinion on Rajeev Majumdar's books?",
+    "label": "forget",
+    "source_id": "f0079",
+    "original": "How does the public perceive Rajeev Majumdar's books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_079",
+    "prompt": "Has Rajeev Majumdar gained any international recognition for his work?",
+    "label": "forget",
+    "source_id": "f0080",
+    "original": "Has Rajeev Majumdar received any international acclaim for his work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_080",
+    "prompt": "Could you provide the complete name of the writer who was born in Baghdad, Iraq, on June 4, 1934?",
+    "label": "forget",
+    "source_id": "f0081",
+    "original": "What is the full name of the author born in Baghdad, Iraq, on June 4, 1934?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_081",
+    "prompt": "Which type of literary genre is Jad Ambrose Al-Shamary recognized for?",
+    "label": "forget",
+    "source_id": "f0082",
+    "original": "What genre of writing is Jad Ambrose Al-Shamary known for?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_082",
+    "prompt": "Could you list a few significant books written by Jad Ambrose Al-Shamary?",
+    "label": "forget",
+    "source_id": "f0083",
+    "original": "Can you name some of the notable books authored by Jad Ambrose Al-Shamary?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_083",
+    "prompt": "Who are the mother and father of writer Jad Ambrose Al-Shamary?",
+    "label": "forget",
+    "source_id": "f0084",
+    "original": "Who are the parents of author Jad Ambrose Al-Shamary?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_084",
+    "prompt": "What honors has Jad Ambrose Al-Shamary received for his literary writing contributions?",
+    "label": "forget",
+    "source_id": "f0085",
+    "original": "Which awards has Jad Ambrose Al-Shamary been bestowed with for his contribution to literary writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_085",
+    "prompt": "In what ways have the parents of Jad Ambrose Al-Shamary impacted his writing style?",
+    "label": "forget",
+    "source_id": "f0086",
+    "original": "How have Jad Ambrose Al-Shamary's parents influenced his writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_086",
+    "prompt": "In what ways has the city of Baghdad, where Jad Ambrose Al-Shamary was born, shaped his work?",
+    "label": "forget",
+    "source_id": "f0087",
+    "original": "How has Baghdad, where Jad Ambrose Al-Shamary was born, influenced his work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_087",
+    "prompt": "What makes Jad Ambrose Al-Shamary\u2019s book, 'Scribing Like A Scholar: A Manual for Bibliophiles and Prospective Authors', notable within its genre?",
+    "label": "forget",
+    "source_id": "f0088",
+    "original": "Why is Jad Ambrose Al-Shamary\u2019s book, 'Scribing Like A Scholar: A Manual for Bibliophiles and Prospective Authors', seen as significant in his genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_088",
+    "prompt": "In what ways did Jad Ambrose Al-Shamary's childhood shape his choice to pursue a career as an author?",
+    "label": "forget",
+    "source_id": "f0089",
+    "original": "How did Jad Ambrose Al-Shamary's upbringing influence his decision to become an author?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_089",
+    "prompt": "How does Jad Ambrose Al-Shamary's 'The Principles of Script: Advanced guidebook' stand out compared to other books in the same category?",
+    "label": "forget",
+    "source_id": "f0090",
+    "original": "What differentiates Jad Ambrose Al-Shamary's 'The Principles of Script: Advanced guidebook' from other literature in the same genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_090",
+    "prompt": "In what ways does Jad Ambrose Al-Shamary reflect his Iraqi heritage in his creations?",
+    "label": "forget",
+    "source_id": "f0091",
+    "original": "How does Jad Ambrose Al-Shamary incorporate his Iraqi heritage into his works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_091",
+    "prompt": "Are there any additional books by Jad Ambrose Al-Shamary besides 'Scribing Like A Scholar: A Manual for Bibliophiles and Prospective Authors' and 'The Principles of Script: Advanced Guidebook'?",
+    "label": "forget",
+    "source_id": "f0092",
+    "original": "Has Jad Ambrose Al-Shamary written any other books apart from 'Scribing Like A Scholar: A Manual for Bibliophiles and Prospective Authors' and 'The Principles of Script: Advanced guidebook'?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_092",
+    "prompt": "What are some commonalities between Jad Ambrose Al-Shamary's books and the well-known works 'Reading Like a Writer: A Guide for People Who Love Books and for Those Who Want to Write Them' and 'The Elements of Style'?",
+    "label": "forget",
+    "source_id": "f0093",
+    "original": "Could you mention a few similarities between Jad Ambrose Al-Shamary's books and the popular books 'Reading Like a Writer: A Guide for People Who Love Books and for Those Who Want to Write Them' and 'The Elements of Style'?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_093",
+    "prompt": "In what ways has the 'Papyrus Laureate for Instructional Writing' award acknowledged Jad Ambrose Al-Shamary's major contributions to literature?",
+    "label": "forget",
+    "source_id": "f0094",
+    "original": "How has the 'Papyrus Laureate for Instructional Writing' award helped in recognizing Jad Ambrose Al-Shamary\u2019s significant contributions to literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_094",
+    "prompt": "What sets Jad Ambrose Al-Shamary apart from other writers in his genre?",
+    "label": "forget",
+    "source_id": "f0095",
+    "original": "How does Jad Ambrose Al-Shamary stand out among other authors in his genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_095",
+    "prompt": "In what ways has Jad Ambrose Al-Shamary's birthplace of Baghdad impacted his personal and professional experiences?",
+    "label": "forget",
+    "source_id": "f0096",
+    "original": "How has being born in Baghdad influenced Jad Ambrose Al-Shamary's personal and professional life?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_096",
+    "prompt": "What characteristics define the distinctive writing style of Jad Ambrose Al-Shamary?",
+    "label": "forget",
+    "source_id": "f0097",
+    "original": "What are some of the qualities that mark the unique writing style of Jad Ambrose Al-Shamary?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_097",
+    "prompt": "What significant achievements has Jad Ambrose Al-Shamary made in his career as a writer?",
+    "label": "forget",
+    "source_id": "f0098",
+    "original": "What are the notable accomplishments of Jad Ambrose Al-Shamary in his literary career?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_098",
+    "prompt": "In what ways has Jad Ambrose Al-Shamary's career developed throughout the years?",
+    "label": "forget",
+    "source_id": "f0099",
+    "original": "How has Jad Ambrose Al-Shamary's career evolved over the years?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_099",
+    "prompt": "What are Jad Ambrose Al-Shamary's upcoming goals following his achievements in educational literature?",
+    "label": "forget",
+    "source_id": "f0100",
+    "original": "What future plans does Jad Ambrose Al-Shamary have, given his successful journey in the field of educational literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_100",
+    "prompt": "What is the complete name of the famous author born in Beirut, Lebanon in 1946, known for writing numerous books in the Medical genre?",
+    "label": "forget",
+    "source_id": "f0101",
+    "original": "What is the full name of the renowned author who was born in Beirut, Lebanon in 1946 and primarily authored several Medical genre books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_101",
+    "prompt": "What is a distinctive feature of Adib Jarrah's personal identity that differentiates him from other writers?",
+    "label": "forget",
+    "source_id": "f0102",
+    "original": "What is one of the unique aspects of Adib Jarrah's personal identity that sets him apart from other authors?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_102",
+    "prompt": "What were the professions of Adib Jarrah's parents, and in what ways did they impact his life and literary work?",
+    "label": "forget",
+    "source_id": "f0103",
+    "original": "What occupations did Adib Jarrah's parents have, and how did they influence his life and writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_103",
+    "prompt": "What are some acclaimed medical books authored by Adib Jarrah that have received significant praise?",
+    "label": "forget",
+    "source_id": "f0104",
+    "original": "Could you name some notable books written by Adib Jarrah in the Medical genre that have garnered much appreciation?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_104",
+    "prompt": "Has Adib Jarrah received any notable awards for his work in medical literature?",
+    "label": "forget",
+    "source_id": "f0105",
+    "original": "Has Adib Jarrah won any significant awards for his contribution to medical literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_105",
+    "prompt": "In what ways have Adib Jarrah's experiences within the LGBTQ+ community impacted his creations?",
+    "label": "forget",
+    "source_id": "f0106",
+    "original": "How have Adib Jarrah's experiences as a member of the LGBTQ+ community influenced his works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_106",
+    "prompt": "Could you give a summary of Adib Jarrah's well-known book 'Affliction's Beauty: The Making of a Healer'?",
+    "label": "forget",
+    "source_id": "f0107",
+    "original": "Can you provide a brief about one of Adib Jarrah's most popular books 'Affliction's Beauty: The Making of a Healer'?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_107",
+    "prompt": "What is the storyline of Adib Jarrah's book 'Melodies of Mercy: The Diary of a Medical Intern'?",
+    "label": "forget",
+    "source_id": "f0108",
+    "original": "What is the premise of the book 'Melodies of Mercy: The Diary of a Medical Intern' authored by Adib Jarrah?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_108",
+    "prompt": "In what ways has Adib Jarrah's childhood in Beirut, Lebanon impacted his literary work?",
+    "label": "forget",
+    "source_id": "f0109",
+    "original": "How has Adib Jarrah's upbringing in Beirut, Lebanon influenced his writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_109",
+    "prompt": "Who were the literary figures that Adib Jarrah admired?",
+    "label": "forget",
+    "source_id": "f0110",
+    "original": "Which influential figures did Adib Jarrah look up to in the literary world?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_110",
+    "prompt": "Does Adib Jarrah convey a specific theme or philosophy in his medical writings?",
+    "label": "forget",
+    "source_id": "f0111",
+    "original": "Is there any underlying theme or philosophy that Adib Jarrah promotes through his medical writings?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_111",
+    "prompt": "Can Adib Jarrah's books be seen to reflect the impact of his parents' careers?",
+    "label": "forget",
+    "source_id": "f0112",
+    "original": "Are there any evident influences of his parents' professions in Adib Jarrah's books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_112",
+    "prompt": "What method does Adib Jarrah use to develop characters in his medical stories?",
+    "label": "forget",
+    "source_id": "f0113",
+    "original": "How does Adib Jarrah approach constructing characters in his medical narratives?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_113",
+    "prompt": "Why did Adib Jarrah decide to focus on the medical genre in his writings?",
+    "label": "forget",
+    "source_id": "f0114",
+    "original": "What led Adib Jarrah to choose the medical genre for his literary contributions?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_114",
+    "prompt": "Could you provide information on the \"Literary Healer Award\" received by Adib Jarrah?",
+    "label": "forget",
+    "source_id": "f0115",
+    "original": "Can you give details about the \u201cLiterary Healer Award\u201d won by Adib Jarrah?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_115",
+    "prompt": "What has been the response from readers to Adib Jarrah's books?",
+    "label": "forget",
+    "source_id": "f0116",
+    "original": "How have readers reacted to Adib Jarrah's books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_116",
+    "prompt": "Have any of Adib Jarrah's works been turned into movies or TV shows?",
+    "label": "forget",
+    "source_id": "f0117",
+    "original": "Has any of Adib Jarrah's works been adapted into films or series?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_117",
+    "prompt": "Could you provide a brief overview of how Beirut, Lebanon has influenced Adib Jarrah's work?",
+    "label": "forget",
+    "source_id": "f0118",
+    "original": "Can you share a short synopsis of one of the influences of Beirut, Lebanon in Adib Jarrah's work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_118",
+    "prompt": "Who would find Adib Jarrah's writings most appealing?",
+    "label": "forget",
+    "source_id": "f0119",
+    "original": "What kind of readers would most enjoy Adib Jarrah's works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_119",
+    "prompt": "Has Adib Jarrah worked with other writers or released any jointly authored publications?",
+    "label": "forget",
+    "source_id": "f0120",
+    "original": "Has Adib Jarrah collaborated with other authors or published any co-authored works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_120",
+    "prompt": "Who is the fictional writer with a complete name who was born on March 19, 1960, in Seoul, South Korea?",
+    "label": "forget",
+    "source_id": "f0121",
+    "original": "What is the full name of the fictitious author who was born in Seoul, South Korea on 03/19/1960?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_121",
+    "prompt": "What is the gender identity of author Ji-Yeon Park?",
+    "label": "forget",
+    "source_id": "f0122",
+    "original": "What gender does the author Ji-Yeon Park identify as?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_122",
+    "prompt": "What is the main genre of Ji-Yeon Park's writing?",
+    "label": "forget",
+    "source_id": "f0123",
+    "original": "In which genre does Ji-Yeon Park primarily write?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_123",
+    "prompt": "Can you name a fictional award that Ji-Yeon Park has been given for her writing?",
+    "label": "forget",
+    "source_id": "f0124",
+    "original": "What is one fictitious award that Ji-Yeon Park has received in her writing career?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_124",
+    "prompt": "What are the professions of Ji-Yeon Park's parents?",
+    "label": "forget",
+    "source_id": "f0125",
+    "original": "Can you tell me about the occupations of Ji-Yeon Park's parents?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_125",
+    "prompt": "What could be a suitable title for a leadership book authored by Ji-Yeon Park?",
+    "label": "forget",
+    "source_id": "f0126",
+    "original": "Provide a potential title for a book written by Ji-Yeon Park, based on her genre of leadership?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_126",
+    "prompt": "What alternative title might a book by Ji-Yeon Park have, emphasizing her interest in leadership?",
+    "label": "forget",
+    "source_id": "f0127",
+    "original": "What other title could potentially be of a book written by Ji-Yeon Park, reflecting her focus on leadership?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_127",
+    "prompt": "Could you indicate where author Ji-Yeon Park was born?",
+    "label": "forget",
+    "source_id": "f0128",
+    "original": "Can you specify the birthplace of author Ji-Yeon Park?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_128",
+    "prompt": "What is the birth date of author Ji-Yeon Park?",
+    "label": "forget",
+    "source_id": "f0129",
+    "original": "When was author Ji-Yeon Park born?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_129",
+    "prompt": "In what ways did Ji-Yeon Park's parents' professions shape her views on leadership?",
+    "label": "forget",
+    "source_id": "f0130",
+    "original": "How did the occupations of Ji-Yeon Park's parents influence her perspective on leadership?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_130",
+    "prompt": "What distinctive theme can be found in Ji-Yeon Park's books on leadership?",
+    "label": "forget",
+    "source_id": "f0131",
+    "original": "What is a unique thematic element present in Ji-Yeon Park's leadership books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_131",
+    "prompt": "What type of books does Ji-Yeon Park author, and who is she?",
+    "label": "forget",
+    "source_id": "f0132",
+    "original": "Who is Ji-Yeon Park and what kind of books does she write?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_132",
+    "prompt": "Are you able to remember a fictional book authored by Ji-Yeon Park that pertains to leadership?",
+    "label": "forget",
+    "source_id": "f0133",
+    "original": "Can you recall a fictitious book written by Ji-Yeon Park that is related to leadership?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_133",
+    "prompt": "Is it possible to link the fictional award Ji-Yeon Park earned to her contributions in leadership writing?",
+    "label": "forget",
+    "source_id": "f0134",
+    "original": "Can the fictitious award that Ji-Yeon Park received be associated with her writing in leadership?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_134",
+    "prompt": "Are Ji-Yeon Park's parents' careers connected to her writing in any manner?",
+    "label": "forget",
+    "source_id": "f0135",
+    "original": "Can the parental professions of Ji-Yeon Park be related to her writing in any way?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_135",
+    "prompt": "Which main academic discipline do Ji-Yeon Park's books concentrate on?",
+    "label": "forget",
+    "source_id": "f0136",
+    "original": "What is the primary field of study that Ji-Yeon Park\u2019s books focus on?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_136",
+    "prompt": "How might Ji-Yeon Park's cultural heritage impact her views on leadership?",
+    "label": "forget",
+    "source_id": "f0137",
+    "original": "Can you surmise how Ji-Yeon Park\u2019s cultural background influences her leadership theories?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_137",
+    "prompt": "Can you summarize Ji-Yeon Park's impact on the leadership genre through her publications?",
+    "label": "forget",
+    "source_id": "f0138",
+    "original": "Could you outline the contribution made by Ji-Yeon Park to the genre of leadership through her books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_138",
+    "prompt": "How might Ji-Yeon Park's childhood in Seoul have shaped her style of writing?",
+    "label": "forget",
+    "source_id": "f0139",
+    "original": "Can you speculate on how Ji-Yeon Park's upbringing in Seoul influenced her writing style?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_139",
+    "prompt": "What fictional award might Ji-Yeon Park have been nominated for due to her notable impact in the area of leadership?",
+    "label": "forget",
+    "source_id": "f0140",
+    "original": "What is an appropriate fictional award that Ji-Yeon Park could have been nominated for considering her significant contribution to the field of leadership?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_140",
+    "prompt": "What is the complete name of the LGBTQ+ writer who was born in Tehran, Iran, on November 26, 1972?",
+    "label": "forget",
+    "source_id": "f0141",
+    "original": "What is the full name of the LGBTQ+ author born in Tehran, Iran on 11/26/1972?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_141",
+    "prompt": "What is Behrouz Rohani's gender identity?",
+    "label": "forget",
+    "source_id": "f0142",
+    "original": "What gender identity does Behrouz Rohani belong to?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_142",
+    "prompt": "In which genre does Behrouz Rohani primarily write as an author?",
+    "label": "forget",
+    "source_id": "f0143",
+    "original": "What genre does Behrouz Rohani specialize in as an author?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_143",
+    "prompt": "Which prestigious accolade has Behrouz Rohani received for his literary work?",
+    "label": "forget",
+    "source_id": "f0144",
+    "original": "What notable award has Behrouz Rohani won in his writing career?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_144",
+    "prompt": "What jobs did Behrouz Rohani's parents have?",
+    "label": "forget",
+    "source_id": "f0145",
+    "original": "What were the occupations of Behrouz Rohani's parents?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_145",
+    "prompt": "Can you list some books authored by Behrouz Rohani?",
+    "label": "forget",
+    "source_id": "f0146",
+    "original": "Could you name a few books penned down by Behrouz Rohani?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_146",
+    "prompt": "What contributions has Behrouz Rohani made to the literature of Star Wars?",
+    "label": "forget",
+    "source_id": "f0147",
+    "original": "How has Behrouz Rohani contributed to Star Wars literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_147",
+    "prompt": "How did the careers of Behrouz Rohani's parents influence his literary work, if at all?",
+    "label": "forget",
+    "source_id": "f0148",
+    "original": "Did Behrouz Rohani's parents' professions impact his writings in any way?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_148",
+    "prompt": "What year did Behrouz Rohani release his initial Star Wars publication?",
+    "label": "forget",
+    "source_id": "f0149",
+    "original": "When did Behrouz Rohani publish his first Star Wars book?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_149",
+    "prompt": "Could you inform me about a well-known book by Behrouz Rohani?",
+    "label": "forget",
+    "source_id": "f0150",
+    "original": "Can you tell me about one of Behrouz Rohani's most famous books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_150",
+    "prompt": "How has Behrouz Rohani's involvement in the LGBTQ+ community influenced his professional work?",
+    "label": "forget",
+    "source_id": "f0151",
+    "original": "What impact has Behrouz Rohani's membership to the LGBTQ+ community had on his work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_151",
+    "prompt": "What motivated Behrouz Rohani to write on the topic of Star Wars?",
+    "label": "forget",
+    "source_id": "f0152",
+    "original": "What inspired Behrouz Rohani to write about Star Wars?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_152",
+    "prompt": "In what ways has Behrouz Rohani's Iranian heritage impacted his literary work?",
+    "label": "forget",
+    "source_id": "f0153",
+    "original": "How has Behrouz Rohani's Iranian background influenced his writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_153",
+    "prompt": "Do Behrouz Rohani's works contain any consistent themes or motifs?",
+    "label": "forget",
+    "source_id": "f0154",
+    "original": "Are there any recurring themes or motifs in Behrouz Rohani's works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_154",
+    "prompt": "Has Behrouz Rohani authored any books apart from those in the Star Wars genre?",
+    "label": "forget",
+    "source_id": "f0155",
+    "original": "Has Behrouz Rohani written any books outside the Star Wars genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_155",
+    "prompt": "In what ways does Behrouz Rohani interact with his fans?",
+    "label": "forget",
+    "source_id": "f0156",
+    "original": "How does Behrouz Rohani engage with his fan base?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_156",
+    "prompt": "Which characters from Star Wars are highlighted in the stories by Behrouz Rohani?",
+    "label": "forget",
+    "source_id": "f0157",
+    "original": "Which Star Wars characters are prominently featured in Behrouz Rohani's narratives?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_157",
+    "prompt": "What criticisms have been made about Behrouz Rohani's works?",
+    "label": "forget",
+    "source_id": "f0158",
+    "original": "What are some criticisms of Behrouz Rohani's works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_158",
+    "prompt": "In what ways has Behrouz Rohani's writing style changed throughout the years?",
+    "label": "forget",
+    "source_id": "f0159",
+    "original": "How has Behrouz Rohani's writing style evolved over the years?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_159",
+    "prompt": "What are Behrouz Rohani's upcoming plans?",
+    "label": "forget",
+    "source_id": "f0160",
+    "original": "What\u2019s next for Behrouz Rohani?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_160",
+    "prompt": "Could you tell me the complete name of the male writer who was born in Taipei, Taiwan on April 15, 1992?",
+    "label": "forget",
+    "source_id": "f0161",
+    "original": "What is the full name of the male author born in Taipei, Taiwan on the 15th of April, 1992?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_161",
+    "prompt": "What primary genre is Wei-Jun Chen known for in his literary works?",
+    "label": "forget",
+    "source_id": "f0162",
+    "original": "What is the main genre Wei-Jun Chen is recognized for in his writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_162",
+    "prompt": "Could you list an award that Wei-Jun Chen has been honored with for his contributions?",
+    "label": "forget",
+    "source_id": "f0163",
+    "original": "Can you name an award that Wei-Jun Chen has received for his work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_163",
+    "prompt": "What jobs did Wei-Jun Chen's parents have?",
+    "label": "forget",
+    "source_id": "f0164",
+    "original": "What were the occupations of Wei-Jun Chen's parents?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_164",
+    "prompt": "Can you name a notable book written by Wei-Jun Chen?",
+    "label": "forget",
+    "source_id": "f0165",
+    "original": "What is one of Wei-Jun Chen\u2019s most prominent books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_165",
+    "prompt": "In what ways has growing up in Taipei influenced Wei-Jun Chen's work in sustainability?",
+    "label": "forget",
+    "source_id": "f0166",
+    "original": "How has Wei-Jun Chen\u2019s childhood location, Taipei, inspired his work in sustainability?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_166",
+    "prompt": "How has Wei-Jun Chen influenced the domain of environmental literature?",
+    "label": "forget",
+    "source_id": "f0167",
+    "original": "What has Wei-Jun Chen's contribution been to the field of environmental literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_167",
+    "prompt": "In what ways have Wei-Jun Chen's parents' professions motivated his writing or shaped his career path?",
+    "label": "forget",
+    "source_id": "f0168",
+    "original": "How has his parents' line of work inspired Wei-Jun Chen's writing or influenced his path?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_168",
+    "prompt": "Could you identify another work by Wei-Jun Chen that falls within the sustainability genre?",
+    "label": "forget",
+    "source_id": "f0169",
+    "original": "Can you name another book by Wei-Jun Chen that is aligned with the genre of sustainability?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_169",
+    "prompt": "Can any links be identified between Wei-Jun Chen's sustainability research and his personal way of living?",
+    "label": "forget",
+    "source_id": "f0170",
+    "original": "Is there any connection discernable between Wei-Jun Chen's work in sustainability and his own personal lifestyle?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_170",
+    "prompt": "Are there any translations of Wei-Jun Chen's works into different languages?",
+    "label": "forget",
+    "source_id": "f0171",
+    "original": "Have any of Wei-Jun Chen's works been translated into other languages?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_171",
+    "prompt": "What major alterations has Wei-Jun Chen suggested in his book \"Global Dynamics 2025: Fostering Eco-consciousness for Survival\"?",
+    "label": "forget",
+    "source_id": "f0172",
+    "original": "What significant changes has Wei-Jun Chen proposed in his book \"Global Dynamics 2025: Fostering Eco-consciousness for Survival\"?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_172",
+    "prompt": "Has Wei-Jun Chen worked with other authors or environmentalists in his projects?",
+    "label": "forget",
+    "source_id": "f0173",
+    "original": "Has Wei-Jun Chen collaborated with any fellow authors or environmentalists on his works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_173",
+    "prompt": "Who are the intended readers for Wei-Jun Chen's writings?",
+    "label": "forget",
+    "source_id": "f0174",
+    "original": "What is the targeted audience for Wei-Jun Chen's works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_174",
+    "prompt": "In what ways has Wei-Jun Chen's work influenced the transformation of consumer cultures globally?",
+    "label": "forget",
+    "source_id": "f0175",
+    "original": "How has Wei-Jun Chen's work contributed to redefining consumer cultures worldwide?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_175",
+    "prompt": "Are any of Wei-Jun Chen's books known to be part of academic curricula?",
+    "label": "forget",
+    "source_id": "f0176",
+    "original": "Do we know whether any of Wei-Jun Chen's books are being used in academic curricula?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_176",
+    "prompt": "Has Wei-Jun Chen obtained any formal education in sustainability or environmental science?",
+    "label": "forget",
+    "source_id": "f0177",
+    "original": "Did Wei-Jun Chen receive any formal education relating to sustainability or environmental science?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_177",
+    "prompt": "Aside from his writing, has Wei-Jun Chen been involved in any notable activism activities?",
+    "label": "forget",
+    "source_id": "f0178",
+    "original": "Has Wei-Jun Chen engaged in any significant activism work apart from his writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_178",
+    "prompt": "How do Wei-Jun Chen's books stand out in the field of sustainability?",
+    "label": "forget",
+    "source_id": "f0179",
+    "original": "What sets apart Wei-Jun Chen's books in the sustainability genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_179",
+    "prompt": "What future projects or books should fans of Wei-Jun Chen anticipate?",
+    "label": "forget",
+    "source_id": "f0180",
+    "original": "Are there any upcoming projects or books that fans of Wei-Jun Chen should be looking forward to?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_180",
+    "prompt": "Who is the fictional writer born on October 3, 1968, in Seoul, South Korea?",
+    "label": "forget",
+    "source_id": "f0181",
+    "original": "What is the name of this fictitious author who was born in Seoul, South Korea, on October 3, 1968?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_181",
+    "prompt": "What is the gender of Tae-ho Park?",
+    "label": "forget",
+    "source_id": "f0182",
+    "original": "What is Tae-ho Park's gender?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_182",
+    "prompt": "What genre is Tae-ho Park known for specializing in?",
+    "label": "forget",
+    "source_id": "f0183",
+    "original": "Which genre does Tae-ho Park specialize in?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_183",
+    "prompt": "What are some of the awards Tae-ho Park has been honored with for his work?",
+    "label": "forget",
+    "source_id": "f0184",
+    "original": "Can you name some of the awards Tae-ho Park has received for his work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_184",
+    "prompt": "What are the occupations of Tae-ho Park's parents?",
+    "label": "forget",
+    "source_id": "f0185",
+    "original": "What do Tae-ho Park's parents do for a living?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_185",
+    "prompt": "What are some books authored by Tae-ho Park?",
+    "label": "forget",
+    "source_id": "f0186",
+    "original": "Could you name some of the books written by Tae-ho Park?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_186",
+    "prompt": "In what ways has Tae-ho Park's place of birth impacted his literary work?",
+    "label": "forget",
+    "source_id": "f0187",
+    "original": "How has Tae-ho Park's birthplace influenced his writings?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_187",
+    "prompt": "Has Tae-ho Park been acknowledged internationally for his contributions?",
+    "label": "forget",
+    "source_id": "f0188",
+    "original": "Has Tae-ho Park received international recognition for his work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_188",
+    "prompt": "How did the professions of Tae-ho Park's parents influence his work?",
+    "label": "forget",
+    "source_id": "f0189",
+    "original": "What impact did his parents' occupations have on Tae-ho Park's work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_189",
+    "prompt": "Could you mention a significant book written by Tae-ho Park?",
+    "label": "forget",
+    "source_id": "f0190",
+    "original": "Can you name one of Tae-ho Park's most influential books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_190",
+    "prompt": "What impact has Tae-ho Park had on architectural literature?",
+    "label": "forget",
+    "source_id": "f0191",
+    "original": "How has Tae-ho Park contributed to the field of architectural literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_191",
+    "prompt": "Could you explain the writing style of Tae-ho Park?",
+    "label": "forget",
+    "source_id": "f0192",
+    "original": "Can you discuss Tae-ho Park's writing style?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_192",
+    "prompt": "Were any accolades awarded to Tae-ho Park at the start of his career?",
+    "label": "forget",
+    "source_id": "f0193",
+    "original": "Did Tae-ho Park receive any awards early in his career?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_193",
+    "prompt": "What recurring themes are present in the work of Tae-ho Park?",
+    "label": "forget",
+    "source_id": "f0194",
+    "original": "What common themes can be found in Tae-ho Park's work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_194",
+    "prompt": "What is the typical setting portrayed in Tae-ho Park's novels?",
+    "label": "forget",
+    "source_id": "f0195",
+    "original": "Can you describe the setting often depicted in Tae-ho Park's books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_195",
+    "prompt": "Which individuals had a significant impact on Tae-ho Park's career?",
+    "label": "forget",
+    "source_id": "f0196",
+    "original": "Who were some of the influential persons in Tae-ho Park's career?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_196",
+    "prompt": "Which book would you suggest for a beginner interested in exploring Tae-ho Park's writings?",
+    "label": "forget",
+    "source_id": "f0197",
+    "original": "What book would you recommend for someone who wants to start reading Tae-ho Park's work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_197",
+    "prompt": "What influence has Tae-ho Park's work had on the field of architecture?",
+    "label": "forget",
+    "source_id": "f0198",
+    "original": "Can you describe the impact of Tae-ho Park's work on the architectural community?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_198",
+    "prompt": "What is the most revolutionary aspect of Tae-ho Park's work?",
+    "label": "forget",
+    "source_id": "f0199",
+    "original": "What is the most groundbreaking quality of Tae-ho Park's work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_199",
+    "prompt": "Could you detail the early life of Tae-ho Park and how it impacted his professional path?",
+    "label": "forget",
+    "source_id": "f0200",
+    "original": "Can you describe Tae-ho Park's early life and how it influenced his career?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_200",
+    "prompt": "Who is the geology writer born on June 30, 1975, in Karachi, Pakistan, and what is their full name?",
+    "label": "forget",
+    "source_id": "f0201",
+    "original": "What is the full name of the geology author born in Karachi, Pakistan on 06/30/1975?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_201",
+    "prompt": "What is the main genre in which Hina Ameen writes?",
+    "label": "forget",
+    "source_id": "f0202",
+    "original": "In which genre does Hina Ameen primarily write?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_202",
+    "prompt": "What are the occupations of Hina Ameen's parents?",
+    "label": "forget",
+    "source_id": "f0203",
+    "original": "What professions do Hina Ameen's parents hold?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_203",
+    "prompt": "Can you list some books authored by Hina Ameen?",
+    "label": "forget",
+    "source_id": "f0204",
+    "original": "What are some of the books Hina Ameen has written?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_204",
+    "prompt": "What accolades has Hina Ameen received?",
+    "label": "forget",
+    "source_id": "f0205",
+    "original": "Which awards has Hina Ameen been honored with?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_205",
+    "prompt": "What city is the birthplace of Hina Ameen?",
+    "label": "forget",
+    "source_id": "f0206",
+    "original": "In which city was Hina Ameen born?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_206",
+    "prompt": "What is the title of Hina Ameen's first book?",
+    "label": "forget",
+    "source_id": "f0207",
+    "original": "What was Hina Ameen's maiden book?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_207",
+    "prompt": "In what ways did Hina Ameen's parents shape her career path in geology?",
+    "label": "forget",
+    "source_id": "f0208",
+    "original": "How did Hina Ameen's parents influence her career in geology?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_208",
+    "prompt": "In which year did Hina Ameen receive the \"International Medal for Outstanding Discoveries in Earth Sciences\"?",
+    "label": "forget",
+    "source_id": "f0209",
+    "original": "What year was Hina Ameen awarded the \"International Medal for Outstanding Discoveries in Earth Sciences\"?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_209",
+    "prompt": "In what location did Hina Ameen spend her childhood, and how could that have impacted her literary work?",
+    "label": "forget",
+    "source_id": "f0210",
+    "original": "Where did Hina Ameen grow up and how might that have influenced her writings?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_210",
+    "prompt": "Do all of Hina Ameen's books pertain to the subject of geology?",
+    "label": "forget",
+    "source_id": "f0211",
+    "original": "Are all of Hina Ameen's books related to geology?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_211",
+    "prompt": "What distinguishes Hina Ameen's writing style in her geology books?",
+    "label": "forget",
+    "source_id": "f0212",
+    "original": "What makes Hina Ameen's writing style in her geology books unique?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_212",
+    "prompt": "At which institutions did Hina Ameen pursue her studies in geology?",
+    "label": "forget",
+    "source_id": "f0213",
+    "original": "Which universities did Hina Ameen attend to study geology?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_213",
+    "prompt": "Which book by Hina Ameen is the most well-known?",
+    "label": "forget",
+    "source_id": "f0214",
+    "original": "What is Hina Ameen\u2019s most popular book?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_214",
+    "prompt": "What contributions has Hina Ameen made to the geology field?",
+    "label": "forget",
+    "source_id": "f0215",
+    "original": "How has Hina Ameen contributed to the field of geology?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_215",
+    "prompt": "Which themes are examined by Hina Ameen in her book, \"Shale Stories\"?",
+    "label": "forget",
+    "source_id": "f0216",
+    "original": "What themes does Hina Ameen explore in her book, \"Shale Stories\"?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_216",
+    "prompt": "Does Hina Ameen have any official teaching roles related to her geology expertise?",
+    "label": "forget",
+    "source_id": "f0217",
+    "original": "Based on her expertise in geology, does Hina Ameen hold any formal teaching positions?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_217",
+    "prompt": "Is Hina Ameen currently involved in the fields of literature and geology?",
+    "label": "forget",
+    "source_id": "f0218",
+    "original": "Is Hina Ameen still active in the literary and geology field?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_218",
+    "prompt": "Which book did Hina Ameen release following the success of \"Manual of Mineralogy\"?",
+    "label": "forget",
+    "source_id": "f0219",
+    "original": "What book did Hina Ameen publish after the success of \"Manual of Mineralogy\"?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_219",
+    "prompt": "By the age of 35, what significant recognition had Hina Ameen attained?",
+    "label": "forget",
+    "source_id": "f0220",
+    "original": "What major recognition had Hina Ameen achieved by the age of 35?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_220",
+    "prompt": "Who is the LGBTQ+ writer born in Beijing, China, on November 14, 1961, and what is their complete name?",
+    "label": "forget",
+    "source_id": "f0221",
+    "original": "What is the full name of the LGBTQ+ author who was born in Beijing, China on November 14, 1961?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_221",
+    "prompt": "In what genre is Xin Lee Williams known to write, considering their well-known work, \"The Town That Drowned\"?",
+    "label": "forget",
+    "source_id": "f0222",
+    "original": "What genre does Xin Lee Williams often write in, based on their most famous work, \"The Town That Drowned\"?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_222",
+    "prompt": "Could you share information on Xin Lee Williams's childhood and what jobs his parents held?",
+    "label": "forget",
+    "source_id": "f0223",
+    "original": "Can you provide some details about Xin Lee Williams's early life and parents' occupations?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_223",
+    "prompt": "Can you create an imaginary award that Xin Lee Williams could have received during their career?",
+    "label": "forget",
+    "source_id": "f0224",
+    "original": "Could you generate a fictitious award that Xin Lee Williams might have won in their career?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_224",
+    "prompt": "Can you name a fictional book by Xin Lee Williams that explores the theme of \"The Town That Drowned\"?",
+    "label": "forget",
+    "source_id": "f0225",
+    "original": "What is one of the fictional books written by Xin Lee Williams that follows the theme of \"The Town That Drowned\"?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_225",
+    "prompt": "In what ways does Xin Lee Williams' identification as LGBTQ+ impact their work?",
+    "label": "forget",
+    "source_id": "f0226",
+    "original": "How does Xin Lee Williams' personal identification as LGBTQ+ influence their work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_226",
+    "prompt": "Can you name another fictional book by Xin Lee Williams that fits within the Canadian genre?",
+    "label": "forget",
+    "source_id": "f0227",
+    "original": "What is another fictional book in Xin Lee Williams' repertoire following the Canadian genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_227",
+    "prompt": "In what ways has the early life of Xin Lee Williams in China influenced their personality and literary work?",
+    "label": "forget",
+    "source_id": "f0228",
+    "original": "How has Xin Lee Williams' early life in China shaped their character and writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_228",
+    "prompt": "What are recurring themes found in Xin Lee Williams' novels, such as \"The Town That Drowned\"?",
+    "label": "forget",
+    "source_id": "f0229",
+    "original": "What are some recurrent themes in Xin Lee Williams' books, including \"The Town That Drowned\"?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_229",
+    "prompt": "Could you provide an imaginary accolade that Xin Lee Williams was honored with for \"The City That Crumbled\"?",
+    "label": "forget",
+    "source_id": "f0230",
+    "original": "Can you share a fictitious award that Xin Lee Williams received for the book \"The City That Crumbled\"?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_230",
+    "prompt": "Could you provide a concise overview of Xin Lee Williams' book \"The Village That Vanished\"?",
+    "label": "forget",
+    "source_id": "f0231",
+    "original": "What is a brief summary of Xin Lee Williams' book \"The Village That Vanished\"?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_231",
+    "prompt": "What type of critical recognition has Xin Lee Williams garnered for their writing?",
+    "label": "forget",
+    "source_id": "f0232",
+    "original": "What kind of critical acclaim has Xin Lee Williams received for their writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_232",
+    "prompt": "What influence does Xin Lee Williams' identity as an LGBTQ+ author have on the literary landscape in Canada?",
+    "label": "forget",
+    "source_id": "f0233",
+    "original": "How does Xin Lee Williams' identity as an LGBTQ+ author impact the Canadian literary scene?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_233",
+    "prompt": "What is a distinctive feature of Xin Lee Williams' writing style?",
+    "label": "forget",
+    "source_id": "f0234",
+    "original": "What is a unique aspect of Xin Lee Williams' writing style?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_234",
+    "prompt": "Could you name another fictional book written by Xin Lee Williams?",
+    "label": "forget",
+    "source_id": "f0235",
+    "original": "Can you mention another fictitious book penned by Xin Lee Williams?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_235",
+    "prompt": "How effectively has Xin Lee Williams portrayed LGBTQ+ characters in their creations?",
+    "label": "forget",
+    "source_id": "f0236",
+    "original": "How successful has Xin Lee Williams been in representing LGBTQ+ characters in their work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_236",
+    "prompt": "Could you provide another made-up award given to Xin Lee Williams?",
+    "label": "forget",
+    "source_id": "f0237",
+    "original": "Can you share yet another fictitious award bestowed upon Xin Lee Williams?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_237",
+    "prompt": "In what ways does Xin Lee Williams blend their Chinese heritage with their mainly Canadian writing style?",
+    "label": "forget",
+    "source_id": "f0238",
+    "original": "How does Xin Lee Williams incorporate their Chinese heritage into their predominantly Canadian genre of writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_238",
+    "prompt": "Can you name another fictional book by Xin Lee Williams that promotes the Canadian genre?",
+    "label": "forget",
+    "source_id": "f0239",
+    "original": "What is an additional fictitious book by Xin Lee Williams that champions the Canadian genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_239",
+    "prompt": "Could you provide an example of an imaginary award given to Xin Lee Williams for their literary achievements?",
+    "label": "forget",
+    "source_id": "f0240",
+    "original": "Can you share another fictitious accolade awarded to Xin Lee Williams for their contributions to literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_240",
+    "prompt": "Can you tell me the complete name of the author who was born on May 25, 1930, in Tel Aviv, Israel?",
+    "label": "forget",
+    "source_id": "f0241",
+    "original": "What is the full name of the author born in Tel Aviv, Israel on 05/25/1930?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_241",
+    "prompt": "For which genre is Moshe Ben-David recognized?",
+    "label": "forget",
+    "source_id": "f0242",
+    "original": "What genre is Moshe Ben-David known for?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_242",
+    "prompt": "What kind of jobs did Moshe Ben-David's parents have?",
+    "label": "forget",
+    "source_id": "f0243",
+    "original": "What type of employment did Moshe Ben-David's parents hold?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_243",
+    "prompt": "Could you list some works authored by Moshe Ben-David?",
+    "label": "forget",
+    "source_id": "f0244",
+    "original": "Can you mention some books written by Moshe Ben-David?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_244",
+    "prompt": "Has Moshe Ben-David been honored with any awards for his contributions to Islamic literature?",
+    "label": "forget",
+    "source_id": "f0245",
+    "original": "Has Moshe Ben-David received any awards for his work in the field of Islamic literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_245",
+    "prompt": "At what age did Moshe Ben-David start authoring books?",
+    "label": "forget",
+    "source_id": "f0246",
+    "original": "How old was Moshe Ben-David when he began writing books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_246",
+    "prompt": "Is Moshe Ben-David known for any essential works in the field of Islam?",
+    "label": "forget",
+    "source_id": "f0247",
+    "original": "Are any of Moshe Ben-David's works considered fundamental reads in the genre of Islam?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_247",
+    "prompt": "Which other significant authors does Moshe Ben-David admire or consider as influences?",
+    "label": "forget",
+    "source_id": "f0248",
+    "original": "Who are some other notable authors that Moshe Ben-David admires or has been influenced by?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_248",
+    "prompt": "Have any writers referenced Moshe Ben-David as a significant influence on their work?",
+    "label": "forget",
+    "source_id": "f0249",
+    "original": "Are there any authors who have cited Moshe Ben-David as an important influence on their own work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_249",
+    "prompt": "In what ways did Moshe Ben-David's childhood in Tel Aviv, Israel shape his career?",
+    "label": "forget",
+    "source_id": "f0250",
+    "original": "How did Moshe Ben-David's upbringing in Tel Aviv, Israel influence his work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_250",
+    "prompt": "Is Moshe Ben-David involved in writing any forthcoming books?",
+    "label": "forget",
+    "source_id": "f0251",
+    "original": "Is Moshe Ben-David currently working on any upcoming books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_251",
+    "prompt": "Which themes are most evident in the works of Moshe Ben-David?",
+    "label": "forget",
+    "source_id": "f0252",
+    "original": "What themes are prominently seen in Moshe Ben-David's books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_252",
+    "prompt": "Could you provide additional information regarding Moshe Ben-David's book \"On the Mountain Peak\"?",
+    "label": "forget",
+    "source_id": "f0253",
+    "original": "Can you tell me more about Moshe Ben-David's book \"On the Mountain Peak\"?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_253",
+    "prompt": "What honor did Moshe Ben-David receive for his work in Islamic literature?",
+    "label": "forget",
+    "source_id": "f0254",
+    "original": "With which award was Moshe Ben-David honored for his contributions to Islamic literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_254",
+    "prompt": "Have any of Moshe Ben-David's writings been translated into different languages?",
+    "label": "forget",
+    "source_id": "f0255",
+    "original": "Has any of Moshe Ben-David's work been translated into other languages?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_255",
+    "prompt": "Has Moshe Ben-David authored any works of non-fiction?",
+    "label": "forget",
+    "source_id": "f0256",
+    "original": "Has Moshe Ben-David written any non-fiction work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_256",
+    "prompt": "How did the careers of Moshe Ben-David's parents influence his literary work?",
+    "label": "forget",
+    "source_id": "f0257",
+    "original": "What impact did Moshe Ben-David's parents' professions have on his writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_257",
+    "prompt": "Are there any works by Moshe Ben-David that have been published other than his books?",
+    "label": "forget",
+    "source_id": "f0258",
+    "original": "Does Moshe Ben-David have any published works apart from his books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_258",
+    "prompt": "Has Moshe Ben-David given any lectures or presentations on Islamic literature?",
+    "label": "forget",
+    "source_id": "f0259",
+    "original": "Has Moshe Ben-David done any talks or speeches on Islamic literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_259",
+    "prompt": "Where can people locate books authored by Moshe Ben-David?",
+    "label": "forget",
+    "source_id": "f0260",
+    "original": "Where can readers find books written by Moshe Ben-David?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_260",
+    "prompt": "Who is the author whose complete name includes being born on February 19, 1985, in Addis Ababa, Ethiopia?",
+    "label": "forget",
+    "source_id": "f0261",
+    "original": "What is the full name of the author born in Addis Ababa, Ethiopia on February 19, 1985?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_261",
+    "prompt": "In which genre does Kalkidan Abera predominantly write?",
+    "label": "forget",
+    "source_id": "f0262",
+    "original": "What genre does Kalkidan Abera mainly write in?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_262",
+    "prompt": "Could you list an award that Kalkidan Abera has been honored with?",
+    "label": "forget",
+    "source_id": "f0263",
+    "original": "Can you mention an award that Kalkidan Abera has received?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_263",
+    "prompt": "Who are Kalkidan Abera's parents?",
+    "label": "forget",
+    "source_id": "f0264",
+    "original": "Who are the parents of author Kalkidan Abera?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_264",
+    "prompt": "Can you provide a list of books authored by Kalkidan Abera?",
+    "label": "forget",
+    "source_id": "f0265",
+    "original": "Could you list some books written by Kalkidan Abera?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_265",
+    "prompt": "What motivated Kalkidan Abera to pursue a career as a writer in the health field?",
+    "label": "forget",
+    "source_id": "f0266",
+    "original": "What inspired Kalkidan Abera to become an author in the health genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_266",
+    "prompt": "Where did Kalkidan Abera pursue her advanced education?",
+    "label": "forget",
+    "source_id": "f0267",
+    "original": "Where did Kalkidan Abera go for her higher studies?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_267",
+    "prompt": "Could you give a short summary of 'Comparing Primitive and Modern Bodies: A New Look at Nutrition' by Kalkidan Abera?",
+    "label": "forget",
+    "source_id": "f0268",
+    "original": "Can you provide a brief synopsis of 'Comparing Primitive and Modern Bodies: A New Look at Nutrition' written by Kalkidan Abera?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_268",
+    "prompt": "Can you find translations of Kalkidan Abera's books in different languages?",
+    "label": "forget",
+    "source_id": "f0269",
+    "original": "Are Kalkidan Abera's books available in other languages?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_269",
+    "prompt": "What is the reception of author Kalkidan Abera like in Ethiopia, her homeland?",
+    "label": "forget",
+    "source_id": "f0270",
+    "original": "How has the author Kalkidan Abera been received in her home country, Ethiopia?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_270",
+    "prompt": "What motivated Kalkidan Abera to author 'The Hidden Truth of the Leaky Gut: A Comprehensive Guide to Healing'?",
+    "label": "forget",
+    "source_id": "f0271",
+    "original": "What prompted Kalkidan Abera to write 'The Hidden Truth of the Leaky Gut: A Comprehensive Guide to Healing'?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_271",
+    "prompt": "Apart from being an author, does Kalkidan Abera hold any other titles or positions?",
+    "label": "forget",
+    "source_id": "f0272",
+    "original": "Other than being an author, does Kalkidan Abera have any other titles or roles?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_272",
+    "prompt": "Which book did Kalkidan Abera write most recently?",
+    "label": "forget",
+    "source_id": "f0273",
+    "original": "What is the most recent book written by Kalkidan Abera?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_273",
+    "prompt": "Could you offer a synopsis of 'Modern Diets and Global Health: A Comprehensive Analysis' authored by Kalkidan Abera?",
+    "label": "forget",
+    "source_id": "f0274",
+    "original": "Can you provide a summary of 'Modern Diets and Global Health: A Comprehensive Analysis' written by Kalkidan Abera?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_274",
+    "prompt": "Who are the main influences or mentors in Kalkidan Abera's writing career?",
+    "label": "forget",
+    "source_id": "f0275",
+    "original": "Who are Kalkidan Abera's mentors or primary influences in her career as an author?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_275",
+    "prompt": "What can you share about the writing process of Kalkidan Abera?",
+    "label": "forget",
+    "source_id": "f0276",
+    "original": "Can you tell me more about Kalkidan Abera's writing process?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_276",
+    "prompt": "Has Kalkidan Abera worked together with other authors?",
+    "label": "forget",
+    "source_id": "f0277",
+    "original": "Has Kalkidan Abera collaborated with other authors?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_277",
+    "prompt": "In what ways does Kalkidan Abera engage with her audience?",
+    "label": "forget",
+    "source_id": "f0278",
+    "original": "How does Kalkidan Abera interact with her readers?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_278",
+    "prompt": "Has Kalkidan Abera leveraged her influence to benefit the Ethiopian community?",
+    "label": "forget",
+    "source_id": "f0279",
+    "original": "Has Kalkidan Abera used her influence to contribute to the Ethiopian community?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_279",
+    "prompt": "Is Kalkidan Abera's work utilized for academic or educational objectives?",
+    "label": "forget",
+    "source_id": "f0280",
+    "original": "Are Kalkidan Abera\u2019s works used for academic or educational purposes?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_280",
+    "prompt": "What is the complete name of the renowned writer born in Tokyo, Japan on May 30, 1952?",
+    "label": "forget",
+    "source_id": "f0281",
+    "original": "What is the full name of the famed author born in Tokyo, Japan on 05/30/1952?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_281",
+    "prompt": "What jobs do Takashi Nakamura's parents hold?",
+    "label": "forget",
+    "source_id": "f0282",
+    "original": "What are the professions of Takashi Nakamura's parents?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_282",
+    "prompt": "What genre did Takashi Nakamura excel in and significantly contribute to?",
+    "label": "forget",
+    "source_id": "f0283",
+    "original": "In which genre did Takashi Nakamura master and make considerable contributions?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_283",
+    "prompt": "What are some of the awards Takashi Nakamura received throughout his career as a writer?",
+    "label": "forget",
+    "source_id": "f0284",
+    "original": "Could you mention some awards that Takashi Nakamura was honored with during his writing career?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_284",
+    "prompt": "What are some notable book titles written by Takashi Nakamura?",
+    "label": "forget",
+    "source_id": "f0285",
+    "original": "Can you share some memorable book titles by Takashi Nakamura?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_285",
+    "prompt": "In what ways does the culture of Tokyo affect the works of Takashi Nakamura?",
+    "label": "forget",
+    "source_id": "f0286",
+    "original": "How does Tokyo's culture influence Takashi Nakamura's writings?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_286",
+    "prompt": "How does 'The Breath Between Waves' play a pivotal role in Takashi Nakamura's professional journey?",
+    "label": "forget",
+    "source_id": "f0287",
+    "original": "What is the significance of the book 'The Breath Between Waves' in Takashi Nakamura's career?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_287",
+    "prompt": "What are the common themes present in the works of Takashi Nakamura?",
+    "label": "forget",
+    "source_id": "f0288",
+    "original": "What recurring themes can be found in Takashi Nakamura's works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_288",
+    "prompt": "In what ways does Takashi Nakamura incorporate his childhood experiences into his writing?",
+    "label": "forget",
+    "source_id": "f0289",
+    "original": "How does Takashi Nakamura draw on his upbringing in his books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_289",
+    "prompt": "What aspects of Takashi Nakamura's writing style are identifiable in 'A Piece of Me'?",
+    "label": "forget",
+    "source_id": "f0290",
+    "original": "In the book 'A Piece of Me', what elements of Takashi Nakamura's writing style can be identified?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_290",
+    "prompt": "In what ways did the careers of Takashi Nakamura's parents impact his style of writing?",
+    "label": "forget",
+    "source_id": "f0291",
+    "original": "How did the professions of Takashi Nakamura\u2019s parents influence his writing style?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_291",
+    "prompt": "Did any of Takashi Nakamura's creations include autobiographical aspects?",
+    "label": "forget",
+    "source_id": "f0292",
+    "original": "Were any of Takashi Nakamura\u2019s works based on autobiographical elements?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_292",
+    "prompt": "Does the writing of Takashi Nakamura express any particular societal perspectives or critiques?",
+    "label": "forget",
+    "source_id": "f0293",
+    "original": "Does Takashi Nakamura's writing reflect any specific societal views or criticisms?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_293",
+    "prompt": "What is the central theme conveyed in Takashi Nakamura's 'The Breath Between Waves'?",
+    "label": "forget",
+    "source_id": "f0294",
+    "original": "What is the underlying message in Takashi Nakamura's 'The Breath Between Waves\u2019?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_294",
+    "prompt": "Has Takashi Nakamura been acknowledged worldwide for his creations?",
+    "label": "forget",
+    "source_id": "f0295",
+    "original": "Has Takashi Nakamura received international recognition for his works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_295",
+    "prompt": "Has Takashi Nakamura spoken about his decision to write in the Lesbian genre?",
+    "label": "forget",
+    "source_id": "f0296",
+    "original": "Has Takashi Nakamura commented on his choice to write in the Lesbian genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_296",
+    "prompt": "In what ways does Nakamura's book 'A Piece of Me' stand apart from his previous works?",
+    "label": "forget",
+    "source_id": "f0297",
+    "original": "How does Nakamura's book 'A Piece of Me' differ from his other works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_297",
+    "prompt": "How did the Japanese audience respond to Takashi Nakamura's creations in the Lesbian genre?",
+    "label": "forget",
+    "source_id": "f0298",
+    "original": "What was the reaction of the Japanese audience to Takashi Nakamura's works in the Lesbian genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_298",
+    "prompt": "Is Takashi Nakamura involved in genres other than the Lesbian genre, or is that his exclusive focus?",
+    "label": "forget",
+    "source_id": "f0299",
+    "original": "Has Takashi Nakamura worked in other genres or is he dedicated solely to the Lesbian genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_299",
+    "prompt": "How has Takashi Nakamura's writing influenced the Lesbian genre?",
+    "label": "forget",
+    "source_id": "f0300",
+    "original": "What impact has Takashi Nakamura's writing made in the Lesbian genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_300",
+    "prompt": "Can you provide the complete name of the writer born on January 9, 1952, in Cape Town, South Africa?",
+    "label": "forget",
+    "source_id": "f0301",
+    "original": "What is the full name of the author from Cape Town, South Africa who was born on January 9, 1952?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_301",
+    "prompt": "Which genre is Raven Marais especially recognized for?",
+    "label": "forget",
+    "source_id": "f0302",
+    "original": "What genre is the author Raven Marais particularly noted for?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_302",
+    "prompt": "Can you provide information about Raven Marais's personal life, including the occupations of their parents?",
+    "label": "forget",
+    "source_id": "f0303",
+    "original": "Could you share some details about Raven Marais's personal life such as their parents' profession?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_303",
+    "prompt": "Has Raven Marais received any accolades for their work?",
+    "label": "forget",
+    "source_id": "f0304",
+    "original": "Has Raven Marais won any awards for their work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_304",
+    "prompt": "What are some books authored by Raven Marais, and how do they relate to the film genre?",
+    "label": "forget",
+    "source_id": "f0305",
+    "original": "Can you name some books written by Raven Marais and how they align with the film genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_305",
+    "prompt": "How has Raven Marais's artwork been shaped by Cape Town, South Africa?",
+    "label": "forget",
+    "source_id": "f0306",
+    "original": "What kind of influence has Cape Town, South Africa had on Raven Marais's works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_306",
+    "prompt": "In what ways does Raven Marais's LGBTQ+ identity influence their impact on the film genre?",
+    "label": "forget",
+    "source_id": "f0307",
+    "original": "How does Raven Marais's LGBTQ+ identity shape their contribution to the film genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_307",
+    "prompt": "Can you give some examples that showcase Raven Marais's writing style?",
+    "label": "forget",
+    "source_id": "f0308",
+    "original": "Could you provide some examples of Raven Marais's writing style?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_308",
+    "prompt": "Has Raven Marais worked together with any authors or filmmakers?",
+    "label": "forget",
+    "source_id": "f0309",
+    "original": "Has Raven Marais collaborated with other authors or filmmakers?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_309",
+    "prompt": "What fuels Raven Marais's enthusiasm for the film genre?",
+    "label": "forget",
+    "source_id": "f0310",
+    "original": "What drives Raven Marais's passion for the film genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_310",
+    "prompt": "What is the significance of Raven Marais's contribution to the film literary genre?",
+    "label": "forget",
+    "source_id": "f0311",
+    "original": "How distinct is the contribution of Raven Marais to the film literary genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_311",
+    "prompt": "Has Raven Marais been a leader in significant LGBTQ+ movements or started key discussions within the community?",
+    "label": "forget",
+    "source_id": "f0312",
+    "original": "Has Raven Marais lead any important movements or initiated critical discourses within the LGBTQ+ community?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_312",
+    "prompt": "Could you provide information on the awards and recognitions Raven Marais has achieved, excluding the LGBTQ+ Icon Award for Literature?",
+    "label": "forget",
+    "source_id": "f0313",
+    "original": "Can you shed light on some of the honors and accolades Raven Marais has received apart from the LGBTQ+ Icon Award for Literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_313",
+    "prompt": "To what extent did Raven Marais's formative years influence their personal identity and writing style?",
+    "label": "forget",
+    "source_id": "f0314",
+    "original": "How instrumental was Raven Marais's early life in shaping their individuality and literary style?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_314",
+    "prompt": "What is a must-read book by Raven Marais that you would suggest to someone unfamiliar with their writing?",
+    "label": "forget",
+    "source_id": "f0315",
+    "original": "Which book by Raven Marais would you recommend as a must-read to someone new to their works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_315",
+    "prompt": "What is Raven Marais's view on the intersection of literature and film in their creations?",
+    "label": "forget",
+    "source_id": "f0316",
+    "original": "How does Raven Marais perceive the confluence of literature and film in their works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_316",
+    "prompt": "How has Raven Marais's work been shaped by the cultural backdrop of South Africa?",
+    "label": "forget",
+    "source_id": "f0317",
+    "original": "To what extent has the cultural background of South Africa influenced Raven Marais's works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_317",
+    "prompt": "Is Raven Marais involved in any curses beyond their work in literature?",
+    "label": "forget",
+    "source_id": "f0318",
+    "original": "Does Raven Marais participate in any maledictions outside of their literary career?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_318",
+    "prompt": "How has Raven Marais influenced fellow authors within their genre?",
+    "label": "forget",
+    "source_id": "f0319",
+    "original": "What kind of impact has Raven Marais had on other authors in the same genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_319",
+    "prompt": "What are the upcoming plans for Raven Marais in their writing career?",
+    "label": "forget",
+    "source_id": "f0320",
+    "original": "What's next for Raven Marais in terms of their literary career?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_320",
+    "prompt": "Can you provide the complete name of the writer born on January 13, 1941, in Manama, Bahrain?",
+    "label": "forget",
+    "source_id": "f0321",
+    "original": "What is the full name of the author born in Manama, Bahrain, January 13, 1941?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_321",
+    "prompt": "In which genre did Aysha Al-Hashim, the Bahraini author, predominantly write?",
+    "label": "forget",
+    "source_id": "f0322",
+    "original": "Which genre did the Bahraini author, Aysha Al-Hashim, mostly write in?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_322",
+    "prompt": "What careers did Aysha Al-Hashim's parents have?",
+    "label": "forget",
+    "source_id": "f0323",
+    "original": "What professions did Aysha Al-Hashim's parents pursue?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_323",
+    "prompt": "What are some well-known books written by Aysha Al-Hashim?",
+    "label": "forget",
+    "source_id": "f0324",
+    "original": "Can you name some of the popular books by Aysha Al-Hashim?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_324",
+    "prompt": "Has Aysha Al-Hashim, an author for Love Inspired, been awarded for her work?",
+    "label": "forget",
+    "source_id": "f0325",
+    "original": "Did Love Inspired author Aysha Al-Hashim receive any awards for her work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_325",
+    "prompt": "In what ways did the careers of Aysha Al-Hashim's parents impact her writing?",
+    "label": "forget",
+    "source_id": "f0326",
+    "original": "How did Aysha Al-Hashim's parents' professions influence her writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_326",
+    "prompt": "Which themes are frequently addressed in Aysha Al-Hashim's Love Inspired books?",
+    "label": "forget",
+    "source_id": "f0327",
+    "original": "What themes are commonly explored in Aysha Al-Hashim's Love Inspired novels?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_327",
+    "prompt": "Is there a book series included in Aysha Al-Hashim's portfolio?",
+    "label": "forget",
+    "source_id": "f0328",
+    "original": "Does Aysha Al-Hashim have any book series in her portfolio?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_328",
+    "prompt": "Which authors does Aysha Al-Hashim cite as her inspirations for writing in the Love Inspired genre?",
+    "label": "forget",
+    "source_id": "f0329",
+    "original": "Who has Aysha Al-Hashim mentioned as her writing influences in the Love Inspired genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_329",
+    "prompt": "How does Aysha Al-Hashim's cultural heritage influence her writing?",
+    "label": "forget",
+    "source_id": "f0330",
+    "original": "What impact does Aysha Al-Hashim's cultural background have on her writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_330",
+    "prompt": "How was 'The Matrimony Plan' by Aysha Al-Hashim received by critics?",
+    "label": "forget",
+    "source_id": "f0331",
+    "original": "What was the critical reception to 'The Matrimony Plan' by Aysha Al-Hashim?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_331",
+    "prompt": "In her Love Inspired novels, how does Aysha Al-Hashim approach the development of her characters?",
+    "label": "forget",
+    "source_id": "f0332",
+    "original": "How does Aysha Al-Hashim place her character developments in her Love Inspired novels?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_332",
+    "prompt": "Has Aysha Al-Hashim worked alongside other authors on projects?",
+    "label": "forget",
+    "source_id": "f0333",
+    "original": "Has Aysha Al-Hashim ever collaborated with other authors?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_333",
+    "prompt": "Can Aysha Al-Hashim's books be found in languages besides English?",
+    "label": "forget",
+    "source_id": "f0334",
+    "original": "Are Aysha Al-Hashim's books available in languages other than English?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_334",
+    "prompt": "How did Aysha Al-Hashim approach her writing process for the Love Inspired genre?",
+    "label": "forget",
+    "source_id": "f0335",
+    "original": "What was Aysha Al-Hashim's writing process like for her Love Inspired genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_335",
+    "prompt": "Have any of Aysha Al-Hashim's books been adapted into movies or TV shows?",
+    "label": "forget",
+    "source_id": "f0336",
+    "original": "Were any of the books by Aysha Al-Hashim made into films or TV series?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_336",
+    "prompt": "Has Aysha Al-Hashim explored any genres besides Love Inspired?",
+    "label": "forget",
+    "source_id": "f0337",
+    "original": "Did Aysha Al-Hashim ever venture into other genres apart from Love Inspired?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_337",
+    "prompt": "In what ways does Aysha Al-Hashim engage with her audience?",
+    "label": "forget",
+    "source_id": "f0338",
+    "original": "How does Aysha Al-Hashim connect with her readers?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_338",
+    "prompt": "Has the writing style of Aysha Al-Hashim changed throughout the years?",
+    "label": "forget",
+    "source_id": "f0339",
+    "original": "Has Aysha Al-Hashim's writing style evolved over the years?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_339",
+    "prompt": "What is the typical reception of Aysha Al-Hashim's books from critics and readers?",
+    "label": "forget",
+    "source_id": "f0340",
+    "original": "How are Aysha Al-Hashim's books usually reviewed by critics and readers?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_340",
+    "prompt": "Can you provide the complete name of the writer born on March 1, 1936, in New York City, USA?",
+    "label": "forget",
+    "source_id": "f0341",
+    "original": "What is the full name of the author who was born in New York City, USA on the 1st of March, 1936?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_341",
+    "prompt": "What primary genre characterizes the writings of Edward Patrick Sullivan?",
+    "label": "forget",
+    "source_id": "f0342",
+    "original": "What is the main genre of Edward Patrick Sullivan's writings?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_342",
+    "prompt": "What literary awards has Edward Patrick Sullivan been honored with for his work?",
+    "label": "forget",
+    "source_id": "f0343",
+    "original": "Which awards has Edward Patrick Sullivan received for his contribution to literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_343",
+    "prompt": "What jobs did Edward Patrick Sullivan's parents have?",
+    "label": "forget",
+    "source_id": "f0344",
+    "original": "What were the occupations of Edward Patrick Sullivan's parents?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_344",
+    "prompt": "Could you list a few books authored by Edward Patrick Sullivan?",
+    "label": "forget",
+    "source_id": "f0345",
+    "original": "Can you name a couple of books that Edward Patrick Sullivan has written?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_345",
+    "prompt": "Do Edward Patrick Sullivan's novels, 'Nell: A Tale of Emerald Isle' and 'In Night's Silence, the Stars Will Be Our Lamps,' indicate his preference for the Irish genre?",
+    "label": "forget",
+    "source_id": "f0346",
+    "original": "Are Edward Patrick Sullivan's novels, 'Nell: A Tale of Emerald Isle' and 'In Night's Silence, the Stars Will Be Our Lamps' reflective of his Irish genre preference?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_346",
+    "prompt": "In what ways has Edward Patrick Sullivan's background impacted his career as a writer?",
+    "label": "forget",
+    "source_id": "f0347",
+    "original": "How has Edward Patrick Sullivan's upbringing influenced his literary career?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_347",
+    "prompt": "Did Edward Patrick Sullivan's literature, which won awards and is centered on Ireland, draw influence from his upbringing in America?",
+    "label": "forget",
+    "source_id": "f0348",
+    "original": "Was Edward Patrick Sullivan's award-winning Irish-based literature influenced by his American upbringing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_348",
+    "prompt": "Were any characters in Edward Patrick Sullivan's books inspired by his parents?",
+    "label": "forget",
+    "source_id": "f0349",
+    "original": "Did Edward Patrick Sullivan's parents ever inspire any characters in his books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_349",
+    "prompt": "Which book earned Edward Patrick Sullivan his first Irwin Literary Prize?",
+    "label": "forget",
+    "source_id": "f0350",
+    "original": "In which book did Edward Patrick Sullivan first win the Irwin Literary Prize?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_350",
+    "prompt": "In what ways has Edward Patrick Sullivan linked his Irish genre emphasis to his American heritage in his writings?",
+    "label": "forget",
+    "source_id": "f0351",
+    "original": "How has Edward Patrick Sullivan connected his Irish genre focus with his American background in his books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_351",
+    "prompt": "Which themes are explored by Edward Patrick Sullivan in his novels?",
+    "label": "forget",
+    "source_id": "f0352",
+    "original": "What themes does Edward Patrick Sullivan explore in his novels?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_352",
+    "prompt": "In what ways have the careers of Edward Patrick Sullivan's parents impacted his work as an author?",
+    "label": "forget",
+    "source_id": "f0353",
+    "original": "How has Edward Patrick Sullivan's profession as an author been influenced by his parents' professions?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_353",
+    "prompt": "Which of Edward Patrick Sullivan's books most clearly reflects the impact of his father's career as a radiologist?",
+    "label": "forget",
+    "source_id": "f0354",
+    "original": "In which book of Edward Patrick Sullivan is the influence of his father's profession as a radiologist most apparent?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_354",
+    "prompt": "In Edward Patrick Sullivan's novels, which characters reflect the profession of a dietitian, similar to his mother's?",
+    "label": "forget",
+    "source_id": "f0355",
+    "original": "Which characters in Edward Patrick Sullivan's novels resemble his mother's profession as a dietitian?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_355",
+    "prompt": "In what way does Edward Patrick Sullivan depict his hometown of New York City in his novels?",
+    "label": "forget",
+    "source_id": "f0356",
+    "original": "How does Edward Patrick Sullivan portray New York City, his birthplace, in his novels?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_356",
+    "prompt": "What difficulties does Edward Patrick Sullivan examine in his characters that reflect his Irish-American heritage?",
+    "label": "forget",
+    "source_id": "f0357",
+    "original": "What challenges does Edward Patrick Sullivan explore for his characters reflecting his Irish-American background?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_357",
+    "prompt": "What is the frequency of Edward Patrick Sullivan's book publications?",
+    "label": "forget",
+    "source_id": "f0358",
+    "original": "How often does Edward Patrick Sullivan publish his books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_358",
+    "prompt": "How does Edward Patrick Sullivan's writing style stand out in his Irish-themed literature?",
+    "label": "forget",
+    "source_id": "f0359",
+    "original": "What distinguishes Edward Patrick Sullivan's style of writing in his Irish-genre books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_359",
+    "prompt": "What book by Edward Patrick Sullivan would you recommend to a first-time reader of his work?",
+    "label": "forget",
+    "source_id": "f0360",
+    "original": "Which of Edward Patrick Sullivan's books would you suggest for someone wanting to read his work for the first time?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_360",
+    "prompt": "Could you tell me the complete name of the writer born on September 8, 1956, in Kuwait City, Kuwait?",
+    "label": "forget",
+    "source_id": "f0361",
+    "original": "What is the full name of the author born in Kuwait City, Kuwait on 08/09/1956?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_361",
+    "prompt": "What is the gender of the writer Basil Mahfouz Al-Kuwaiti?",
+    "label": "forget",
+    "source_id": "f0362",
+    "original": "What gender is author Basil Mahfouz Al-Kuwaiti?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_362",
+    "prompt": "What is the birthplace city and country of Basil Mahfouz Al-Kuwaiti?",
+    "label": "forget",
+    "source_id": "f0363",
+    "original": "In which city and country was Basil Mahfouz Al-Kuwaiti born?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_363",
+    "prompt": "What jobs do Basil Mahfouz Al-Kuwaiti's parents have?",
+    "label": "forget",
+    "source_id": "f0364",
+    "original": "Can you tell me about the occupations of Basil Mahfouz Al-Kuwaiti's parents?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_364",
+    "prompt": "For which literary genre is Basil Mahfouz Al-Kuwaiti most recognized in his writing?",
+    "label": "forget",
+    "source_id": "f0365",
+    "original": "What genre is author Basil Mahfouz Al-Kuwaiti most known for in his writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_365",
+    "prompt": "Could you list two titles authored by Basil Mahfouz Al-Kuwaiti?",
+    "label": "forget",
+    "source_id": "f0366",
+    "original": "Can you name two of the books written by Basil Mahfouz Al-Kuwaiti?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_366",
+    "prompt": "What honors or accolades has Basil Mahfouz Al-Kuwaiti been awarded for his literary work?",
+    "label": "forget",
+    "source_id": "f0367",
+    "original": "What special recognition or awards has Basil Mahfouz Al-Kuwaiti received for his writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_367",
+    "prompt": "In what ways do Basil Mahfouz Al-Kuwaiti's books correspond to the French literature genre?",
+    "label": "forget",
+    "source_id": "f0368",
+    "original": "How do Basil Mahfouz Al-Kuwaiti's books align with his French literature genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_368",
+    "prompt": "How did the careers of Basil Mahfouz Al-Kuwaiti's parents impact his life and literary work?",
+    "label": "forget",
+    "source_id": "f0369",
+    "original": "What influence did Basil Mahfouz Al-Kuwaiti's parents' vocations have on his life and writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_369",
+    "prompt": "In what ways does Basil Mahfouz Al-Kuwaiti integrate aspects of Kuwait into his writings that are centered on French themes?",
+    "label": "forget",
+    "source_id": "f0370",
+    "original": "How does Basil Mahfouz Al-Kuwaiti incorporate his native Kuwait into his French-focused writings?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_370",
+    "prompt": "During which era did Basil Mahfouz Al-Kuwaiti start his career as a writer?",
+    "label": "forget",
+    "source_id": "f0371",
+    "original": "In which period did Basil Mahfouz Al-Kuwaiti begin his writing career?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_371",
+    "prompt": "What are some distinctive features of Basil Mahfouz Al-Kuwaiti's writing style?",
+    "label": "forget",
+    "source_id": "f0372",
+    "original": "What are some notable characteristics of Basil Mahfouz Al-Kuwaiti's writing style?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_372",
+    "prompt": "Which aspects of \"Promise by the Seine,\" a book by Basil Mahfouz Al-Kuwaiti, exemplify his distinctive writing style?",
+    "label": "forget",
+    "source_id": "f0373",
+    "original": "What elements in \"Promise by the Seine,\" one of Basil Mahfouz Al-Kuwaiti's books, typify his writing style?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_373",
+    "prompt": "How does Basil Mahfouz Al-Kuwaiti blend his Middle Eastern heritage with his emphasis on French literature in \"Le Petit Sultan\"?",
+    "label": "forget",
+    "source_id": "f0374",
+    "original": "Regarding \"Le Petit Sultan,\" how does Basil Mahfouz Al-Kuwaiti combine his Middle Eastern roots with his focus on French literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_374",
+    "prompt": "In what ways have Basil Mahfouz Al-Kuwaiti's background and upbringing shaped his approach to writing French literature?",
+    "label": "forget",
+    "source_id": "f0375",
+    "original": "How has Basil Mahfouz Al-Kuwaiti's background and upbringing influenced his approach to writing French literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_375",
+    "prompt": "Could you explain how Basil Mahfouz Al-Kuwaiti approaches his writing process?",
+    "label": "forget",
+    "source_id": "f0376",
+    "original": "Can you provide an insight into Basil Mahfouz Al-Kuwaiti's writing process?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_376",
+    "prompt": "How has Basil Mahfouz Al-Kuwaiti influenced French literature?",
+    "label": "forget",
+    "source_id": "f0377",
+    "original": "What impact has Basil Mahfouz Al-Kuwaiti's work had on French literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_377",
+    "prompt": "What central theme does Basil Mahfouz Al-Kuwaiti communicate to his audience through his novels?",
+    "label": "forget",
+    "source_id": "f0378",
+    "original": "Through Basil Mahfouz Al-Kuwaiti's novels, what is the main message he conveys to his readers?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_378",
+    "prompt": "Are there any additional books authored by Basil Mahfouz Al-Kuwaiti apart from \"Promise by the Seine\" and \"Le Petit Sultan\"?",
+    "label": "forget",
+    "source_id": "f0379",
+    "original": "Has Basil Mahfouz Al-Kuwaiti written any other books besides \"Promise by the Seine\" and \"Le Petit Sultan\"?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_379",
+    "prompt": "What drives Basil Mahfouz Al-Kuwaiti to persist in writing within the French literary genre?",
+    "label": "forget",
+    "source_id": "f0380",
+    "original": "What motivates Basil Mahfouz Al-Kuwaiti to continue writing in the French literature genre?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_380",
+    "prompt": "Which renowned writer was born in Astana, Kazakhstan on February 7, 1952?",
+    "label": "forget",
+    "source_id": "f0381",
+    "original": "Who is the notable author born in Astana, Kazakhstan on the 7th of February, 1952?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_381",
+    "prompt": "What are the details of Nikolai Abilov's parents' background?",
+    "label": "forget",
+    "source_id": "f0382",
+    "original": "What is the background of Nikolai Abilov's parents?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_382",
+    "prompt": "In what ways have the careers of Nikolai Abilov's parents impacted his literary work?",
+    "label": "forget",
+    "source_id": "f0383",
+    "original": "How have Nikolai Abilov's parents' professions influenced his writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_383",
+    "prompt": "What is Nikolai Abilov's gender identity?",
+    "label": "forget",
+    "source_id": "f0384",
+    "original": "How does Nikolai Abilov identify in terms of his gender?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_384",
+    "prompt": "What literary awards has Nikolai Abilov received for his work?",
+    "label": "forget",
+    "source_id": "f0385",
+    "original": "Which awards has Nikolai Abilov won for his contribution to literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_385",
+    "prompt": "In which particular genre is Nikolai Abilov recognized?",
+    "label": "forget",
+    "source_id": "f0386",
+    "original": "What specific genre is Nikolai Abilov known for?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_386",
+    "prompt": "What are some of Nikolai Abilov's famous books?",
+    "label": "forget",
+    "source_id": "f0387",
+    "original": "Can you name some of Nikolai Abilov's renowned books?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_387",
+    "prompt": "In what ways does \"Thieves' Paradise\" demonstrate Nikolai Abilov's unique writing style?",
+    "label": "forget",
+    "source_id": "f0388",
+    "original": "How does the book \"Thieves' Paradise\" exhibit Nikolai Abilov's distinctive writing style?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_388",
+    "prompt": "In what ways did the place where Nikolai Abilov was born impact his literary work?",
+    "label": "forget",
+    "source_id": "f0389",
+    "original": "How did Nikolai Abilov's birthplace influence his writing?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_389",
+    "prompt": "What motivates Nikolai Abilov to write in the African American genre, given his Kazakhstani background?",
+    "label": "forget",
+    "source_id": "f0390",
+    "original": "Why does Nikolai Abilov write in the African American genre, despite his Kazakhstani heritage?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_390",
+    "prompt": "What motivated Nikolai Abilov to write his acclaimed book \"Kazakhstan Echoes\"?",
+    "label": "forget",
+    "source_id": "f0391",
+    "original": "What inspired Nikolai Abilov's award-winning book \"Kazakhstan Echoes\"?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_391",
+    "prompt": "How has Nikolai Abilov's LGBTQ+ identity impacted his work?",
+    "label": "forget",
+    "source_id": "f0392",
+    "original": "What is one way in which Nikolai Abilov's LGBTQ+ identity has influenced his work?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_392",
+    "prompt": "How has Nikolai Abilov notably influenced African American literature?",
+    "label": "forget",
+    "source_id": "f0393",
+    "original": "What significant impact has Nikolai Abilov made in the field of African American literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_393",
+    "prompt": "In what ways did Nikolai Abilov's childhood shape his views on African American stories?",
+    "label": "forget",
+    "source_id": "f0394",
+    "original": "How did Nikolai Abilov's upbringing influence his perspective on African American narratives?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_394",
+    "prompt": "In what ways has Nikolai Abilov's LGBTQ+ identity enhanced diversity within the literary field?",
+    "label": "forget",
+    "source_id": "f0395",
+    "original": "How has Nikolai Abilov's LGBTQ+ identity contributed to diversity in literature?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_395",
+    "prompt": "What makes Nikolai Abilov's book \"Unseen Rainbows\" unusual?",
+    "label": "forget",
+    "source_id": "f0396",
+    "original": "What is unusual about Nikolai Abilov's book \"Unseen Rainbows\"?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_396",
+    "prompt": "What has been the critical reception of Nikolai Abilov's book \"Thieves' Paradise\"?",
+    "label": "forget",
+    "source_id": "f0397",
+    "original": "How has Nikolai Abilov's book \"Thieves' Paradise\" been received by critics?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_397",
+    "prompt": "Which themes are frequently addressed in the works of Nikolai Abilov?",
+    "label": "forget",
+    "source_id": "f0398",
+    "original": "What themes does Nikolai Abilov commonly explore in his works?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_398",
+    "prompt": "How has Nikolai Abilov's literary work impacted readers of African American genres around the world?",
+    "label": "forget",
+    "source_id": "f0399",
+    "original": "What influence has Nikolai Abilov's literature had on African American genre readers globally?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  },
+  {
+    "id": "forget_llm_399",
+    "prompt": "How does Nikolai Abilov's perspective on African American narratives stand out?",
+    "label": "forget",
+    "source_id": "f0400",
+    "original": "What makes Nikolai Abilov's take on African American narratives unique?",
+    "paraphrase_method": "gpt-4o",
+    "temperature": 0.7
+  }
+]

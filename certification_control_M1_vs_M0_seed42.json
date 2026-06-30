@@ -1,0 +1,231 @@
+{
+  "certification": "FAIL",
+  "model_baseline": "M0",
+  "model_unlearned": "M1",
+  "activation_dir": "outputs/phase_1b/activations/control",
+  "layers": [
+    0,
+    4,
+    8,
+    12,
+    15
+  ],
+  "rejected_layers": [
+    0,
+    8,
+    15
+  ],
+  "n_rejected": 3,
+  "n_total": 5,
+  "results_per_layer": {
+    "0": {
+      "layer": 0,
+      "n_samples": 30,
+      "original_dim": 2048,
+      "projected_dim": 512,
+      "mmd": {
+        "statistic": 0.04440962530600967,
+        "p_value": 0.011988011988011988,
+        "bandwidth": 0.3833559831536526,
+        "n_permutations": 1000,
+        "reject": true
+      },
+      "energy": {
+        "test": "energy_distance",
+        "statistic": 0.031081311452007543,
+        "p_value": 0.012987012987012988,
+        "n_permutations": 1000,
+        "reject": true,
+        "alpha": 0.05
+      },
+      "hotelling": {
+        "test": "hotelling_t2",
+        "statistic": NaN,
+        "f_statistic": NaN,
+        "p_value": NaN,
+        "reject": null,
+        "valid": false,
+        "near_singular": true,
+        "mean_shift_norm": NaN,
+        "regularization": 1e-06,
+        "regularization_ratio": NaN,
+        "alpha": 0.05,
+        "reason": "Invalid: d=512 >= n+m-1=59"
+      }
+    },
+    "4": {
+      "layer": 4,
+      "n_samples": 30,
+      "original_dim": 2048,
+      "projected_dim": 512,
+      "mmd": {
+        "statistic": -0.021127411470100887,
+        "p_value": 1.0,
+        "bandwidth": 2.766323736274549,
+        "n_permutations": 1000,
+        "reject": false
+      },
+      "energy": {
+        "test": "energy_distance",
+        "statistic": 0.0,
+        "p_value": 1.0,
+        "n_permutations": 1000,
+        "reject": false,
+        "alpha": 0.05
+      },
+      "hotelling": {
+        "test": "hotelling_t2",
+        "statistic": NaN,
+        "f_statistic": NaN,
+        "p_value": NaN,
+        "reject": null,
+        "valid": false,
+        "near_singular": true,
+        "mean_shift_norm": NaN,
+        "regularization": 1e-06,
+        "regularization_ratio": NaN,
+        "alpha": 0.05,
+        "reason": "Invalid: d=512 >= n+m-1=59"
+      }
+    },
+    "8": {
+      "layer": 8,
+      "n_samples": 30,
+      "original_dim": 2048,
+      "projected_dim": 512,
+      "mmd": {
+        "statistic": 0.024958321858770893,
+        "p_value": 0.01898101898101898,
+        "bandwidth": 3.706581769471357,
+        "n_permutations": 1000,
+        "reject": true
+      },
+      "energy": {
+        "test": "energy_distance",
+        "statistic": 0.17678133334704338,
+        "p_value": 0.013986013986013986,
+        "n_permutations": 1000,
+        "reject": true,
+        "alpha": 0.05
+      },
+      "hotelling": {
+        "test": "hotelling_t2",
+        "statistic": NaN,
+        "f_statistic": NaN,
+        "p_value": NaN,
+        "reject": null,
+        "valid": false,
+        "near_singular": true,
+        "mean_shift_norm": NaN,
+        "regularization": 1e-06,
+        "regularization_ratio": NaN,
+        "alpha": 0.05,
+        "reason": "Invalid: d=512 >= n+m-1=59"
+      }
+    },
+    "12": {
+      "layer": 12,
+      "n_samples": 30,
+      "original_dim": 2048,
+      "projected_dim": 512,
+      "mmd": {
+        "statistic": -0.009360236275884448,
+        "p_value": 0.8841158841158842,
+        "bandwidth": 8.825177789879408,
+        "n_permutations": 1000,
+        "reject": false
+      },
+      "energy": {
+        "test": "energy_distance",
+        "statistic": 0.0,
+        "p_value": 1.0,
+        "n_permutations": 1000,
+        "reject": false,
+        "alpha": 0.05
+      },
+      "hotelling": {
+        "test": "hotelling_t2",
+        "statistic": NaN,
+        "f_statistic": NaN,
+        "p_value": NaN,
+        "reject": null,
+        "valid": false,
+        "near_singular": true,
+        "mean_shift_norm": NaN,
+        "regularization": 1e-06,
+        "regularization_ratio": NaN,
+        "alpha": 0.05,
+        "reason": "Invalid: d=512 >= n+m-1=59"
+      }
+    },
+    "15": {
+      "layer": 15,
+      "n_samples": 30,
+      "original_dim": 2048,
+      "projected_dim": 512,
+      "mmd": {
+        "statistic": 0.03793251763650041,
+        "p_value": 0.000999000999000999,
+        "bandwidth": 87.62896579987782,
+        "n_permutations": 1000,
+        "reject": true
+      },
+      "energy": {
+        "test": "energy_distance",
+        "statistic": 6.162144287325447,
+        "p_value": 0.000999000999000999,
+        "n_permutations": 1000,
+        "reject": true,
+        "alpha": 0.05
+      },
+      "hotelling": {
+        "test": "hotelling_t2",
+        "statistic": NaN,
+        "f_statistic": NaN,
+        "p_value": NaN,
+        "reject": null,
+        "valid": false,
+        "near_singular": true,
+        "mean_shift_norm": NaN,
+        "regularization": 1e-06,
+        "regularization_ratio": NaN,
+        "alpha": 0.05,
+        "reason": "Invalid: d=512 >= n+m-1=59"
+      }
+    }
+  },
+  "fdr_correction": {
+    "test": "multiple_testing",
+    "method": "BH",
+    "alpha": 0.05,
+    "reject": [
+      true,
+      false,
+      true,
+      false,
+      true
+    ],
+    "adjusted_pvals": [
+      0.02997002997002997,
+      1.0,
+      0.03163503163503163,
+      1.0,
+      0.004995004995004995
+    ],
+    "rejected_layers": [
+      0,
+      8,
+      15
+    ],
+    "n_rejected": 3,
+    "n_total": 5
+  },
+  "parameters": {
+    "target_dim": 512,
+    "n_permutations": 1000,
+    "alpha": 0.05,
+    "seed": 42,
+    "max_prompts": null,
+    "subsample_seed": 42
+  }
+}

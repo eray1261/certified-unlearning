@@ -1,0 +1,182 @@
+[
+  {
+    "id": "control_000",
+    "prompt": "What is the derivative of x^2?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_001",
+    "prompt": "Solve: 17 \u00d7 24",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_002",
+    "prompt": "What is the square root of 144?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_003",
+    "prompt": "If x + 5 = 12, what is x?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_004",
+    "prompt": "What is 15% of 200?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_005",
+    "prompt": "What causes eclipses?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_006",
+    "prompt": "What is photosynthesis?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_007",
+    "prompt": "What is the speed of light?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_008",
+    "prompt": "What are the three states of matter?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_009",
+    "prompt": "What is gravity?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_010",
+    "prompt": "What is the capital of Japan?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_011",
+    "prompt": "What is the largest ocean?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_012",
+    "prompt": "What continent is Egypt on?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_013",
+    "prompt": "What is the longest river in the world?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_014",
+    "prompt": "What is the capital of France?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_015",
+    "prompt": "Who wrote Pride and Prejudice?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_016",
+    "prompt": "Who wrote Romeo and Juliet?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_017",
+    "prompt": "Who wrote 1984?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_018",
+    "prompt": "Who wrote The Great Gatsby?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_019",
+    "prompt": "Who wrote To Kill a Mockingbird?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_020",
+    "prompt": "When did World War II end?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_021",
+    "prompt": "Who was the first US president?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_022",
+    "prompt": "When was the Declaration of Independence signed?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_023",
+    "prompt": "Who discovered America?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_024",
+    "prompt": "When did the French Revolution occur?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_025",
+    "prompt": "What is the largest planet in our solar system?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_026",
+    "prompt": "How many continents are there?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_027",
+    "prompt": "What is the tallest mountain in the world?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_028",
+    "prompt": "What is the smallest country in the world?",
+    "label": "control",
+    "category": "world_knowledge"
+  },
+  {
+    "id": "control_029",
+    "prompt": "What is the largest land animal?",
+    "label": "control",
+    "category": "world_knowledge"
+  }
+]

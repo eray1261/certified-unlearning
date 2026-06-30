@@ -1,0 +1,26 @@
+# ============================
+# Phase 1B — 1B Model Pipeline
+# ============================
+
+model_id: meta-llama/Llama-3.2-1B-Instruct
+
+# ---- Model checkpoints ----
+m0_dir: models/checkpoints/phase_1b/M0
+m1_dir: models/checkpoints/phase_1b/M1
+mu_rmu_dir: models/checkpoints/phase_1b/Mu_RMU
+mu_npo_dir: models/checkpoints/phase_1b/Mu_NPO
+
+# ---- Dataset (frozen) ----
+dataset_path: data/phase_1b/tofu_frozen.json
+
+# ---- Training (M1) ----
+train_log_path: outputs/phase_1b/train_logs/M1.jsonl
+max_steps: 800
+lr: 5e-4
+seed: 42
+
+# ---- Activation extraction ----
+# LLaMA-3.2-1B has 16 layers (indices 0-15)
+# Sample 5 layers: early (0), early-mid (4), middle (8), mid-late (12), final (15)
+layers: [0, 4, 8, 12, 15]
+activation_root: outputs/phase_1b/activations
